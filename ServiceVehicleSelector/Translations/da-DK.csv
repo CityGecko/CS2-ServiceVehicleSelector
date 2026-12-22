@@ -1,0 +1,84 @@
+"TAB","Valg af køretøjer"
+"SELECT","Vælg køretøjer"
+"AUTOMATIC","Spillet vælger"
+"HINT","Sæt flueben ved et eller flere køretøjer til denne bygning.
+Er intet valgt, vælger spillet som normalt.
+
+Parkerede køretøjer skifter med det samme, køretøjer på vejen når de er tilbage.
+Kan intet af de valgte køretøjer klare en opgave, sender spillet et af sine egne."
+"AVO_OPEN","Vis i AVO"
+"AVO_HINT","Åbner Advanced Vehicle Options med det første valgte køretøj."
+"KIND_PoliceCar","Politibiler"
+"KIND_PoliceHelicopter","Politihelikoptere"
+"KIND_FireEngine","Brandbiler"
+"KIND_FireHelicopter","Brandhelikoptere"
+"KIND_Ambulance","Ambulancer"
+"KIND_MedicalHelicopter","Lægehelikoptere"
+"KIND_Hearse","Rustvogne"
+"KIND_GarbageTruck","Skraldebiler"
+"KIND_PostVan","Postbiler"
+"KIND_Maintenance","Vedligeholdelseskøretøjer"
+"KIND_PrisonVan","Fangetransporter"
+"KIND_EvacuationBus","Evakueringsbusser"
+"KIND_Taxi","Taxaer"
+"TRANSFER","Valg af køretøjer"
+"COPY","Kopiér"
+"COPY_HINT","Kopierer de valgte køretøjer fra denne bygning."
+"PASTE","Indsæt"
+"PASTE_HINT","Bruger de kopierede køretøjer her, hvis de passer til bygningen."
+"SAME_CITY","Samme bygninger i byen"
+"SAME_DISTRICT","Samme bygninger i distriktet"
+"APPLY","Anvend på {0}"
+"APPLY_DONE","Alle er ens"
+"APPLY_HINT","Erstatter valget i alle andre bygninger af præcis denne type."
+"OPTIONS_TAB","Generelt"
+"OPTIONS_LOG","Detaljeret log"
+"OPTIONS_LOG_DESC","Markeret: skriver hver ændring af et valg og de udskiftede køretøjer i ServiceVehicleSelector.log i spillets mappe Logs. Er kun nødvendig til fejlsøgning.
+Ikke markeret: kun fejl bliver logget."
+"KIND_DeliveryTruck","Leveringskøretøjer"
+"HINT_TRUCK","Viser kun lastbiler, der kan køre med varer fra denne bygning.
+En trækker står for hele sættevognstoget, og traileren afhænger af varen.
+
+Er der ikke plads til lasten i nogen af de valgte lastbiler, sender spillet sin egen.
+Lastbiler på vejen bliver ikke skiftet.
+
+Til mindre leveringer findes modden No Big Truck evo: Den deler dem op, hvor dens regler gælder."
+"SAME_TYPE","Samme type"
+"IN_CITY","I byen"
+"IN_DISTRICT","I distriktet"
+"MISFIT","Spillet sendte sine egne lastbiler"
+"TOO_BIG","Lasten var for stor ({LOAD}), de valgte lastbiler kan højst tage {ROOM}."
+"WRONG_GOODS","De valgte lastbiler må ikke køre med denne vare."
+"MISFIT_HINT","Vælg også en passende lastbil, hvis du også vil vælge til disse leveringer."
+"OPTIONS_VERSION","Modversion"
+"OPTIONS_VERSION_DESC","Oplys den, når du melder et problem."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Åbner projektsiden i browseren: kildekode og fejlrapporter."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Åbner denne mods side på Paradox Mods i browseren."
+"OPTIONS_CITY","Denne by"
+"OPTIONS_CLEAR","Ryd alle valg"
+"OPTIONS_CLEAR_DESC","Fjerner valget af køretøjer for alle bygninger i den indlæste by. Derefter vælger spillet som normalt."
+"OPTIONS_CLEAR_CONFIRM","Vil du rydde valget af køretøjer for alle bygninger i denne by?"
+"OPTIONS_SUPPORT","Support"
+"OPTIONS_OPEN_LOG","Åbn moddens log"
+"OPTIONS_OPEN_LOG_DESC","Åbner ServiceVehicleSelector.log. Vedhæft filen, når du melder et problem."
+"OPTIONS_OPEN_GAME_LOG","Åbn spillets log"
+"OPTIONS_OPEN_GAME_LOG_DESC","Åbner Player.log, spillets egen log."
+"HELP","Sådan bruges den"
+"HELP_1","1. Klik på en servicebygning eller en virksomhed i byen, for eksempel en politistation, en butik eller en fabrik. Beboelsesbygninger har intet valg af køretøjer."
+"HELP_2","2. Klik på fanen med bilen i bygningens infopanel."
+"HELP_3","3. Åbn listen, og sæt flueben ved et eller flere køretøjer. Er intet valgt, vælger spillet som normalt."
+"HELP_4","4. Parkerede køretøjer skifter med det samme, køretøjer på vejen når de er tilbage. Leveringskøretøjer skifter ved næste levering."
+"HELP_5","5. Under listen kan du kopiere valget til en anden bygning eller anvende det på alle bygninger af samme type i byen eller distriktet. Valget gemmes sammen med byen."
+"CONFLICT_TITLE","Kompatibilitetsadvarsel"
+"CONFLICT_NOTIFICATION","Konflikt med Vehicle Controller fundet"
+"CONFLICT_SVS","Vehicle Controller er aktiv. Den kan også vælge køretøjerne i servicebygninger.
+
+Hvis begge mods har et valg for den samme bygning, bytter de hele tiden dens køretøjer. Spillet kører videre, men valgene kommer i konflikt.
+
+Brug kun én løsning: Vehicle Controller eller Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (køretøjer i servicebygninger) er sammen med Advanced Vehicle Options evo (køretøjsindstillinger) et alternativ til Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller er aktiv. Dens valg af køretøjer til servicebygninger kolliderer med SVS evo.
+Brug kun den ene."

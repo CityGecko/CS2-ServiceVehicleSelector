@@ -1,0 +1,84 @@
+"TAB","Voertuigkeuze"
+"SELECT","Voertuigen kiezen"
+"AUTOMATIC","Het spel kiest"
+"HINT","Vink een of meer voertuigen aan voor dit gebouw.
+Is er niets aangevinkt, dan kiest het spel zoals altijd.
+
+Geparkeerde voertuigen wisselen meteen, voertuigen onderweg zodra ze terug zijn.
+Kan geen aangevinkt voertuig een opdracht uitvoeren, dan stuurt het spel er zelf een."
+"AVO_OPEN","Tonen in AVO"
+"AVO_HINT","Opent Advanced Vehicle Options met het eerste aangevinkte voertuig."
+"KIND_PoliceCar","Politieauto's"
+"KIND_PoliceHelicopter","Politiehelikopters"
+"KIND_FireEngine","Brandweerwagens"
+"KIND_FireHelicopter","Blushelikopters"
+"KIND_Ambulance","Ambulances"
+"KIND_MedicalHelicopter","Traumahelikopters"
+"KIND_Hearse","Lijkwagens"
+"KIND_GarbageTruck","Vuilniswagens"
+"KIND_PostVan","Postbusjes"
+"KIND_Maintenance","Onderhoudsvoertuigen"
+"KIND_PrisonVan","Gevangenenbusjes"
+"KIND_EvacuationBus","Evacuatiebussen"
+"KIND_Taxi","Taxi's"
+"TRANSFER","Voertuigkeuze"
+"COPY","Kopiëren"
+"COPY_HINT","Kopieert de aangevinkte voertuigen van dit gebouw."
+"PASTE","Plakken"
+"PASTE_HINT","Gebruikt hier de gekopieerde voertuigen, voor zover ze bij dit gebouw passen."
+"SAME_CITY","Zelfde gebouwen in de stad"
+"SAME_DISTRICT","Zelfde gebouwen in de wijk"
+"APPLY","Toepassen op {0}"
+"APPLY_DONE","Allemaal gelijk"
+"APPLY_HINT","Vervangt de keuze van alle andere gebouwen van precies dit type."
+"OPTIONS_TAB","Algemeen"
+"OPTIONS_LOG","Uitgebreid logboek"
+"OPTIONS_LOG_DESC","Aangevinkt: schrijft elke wijziging van een keuze en de gewisselde voertuigen naar ServiceVehicleSelector.log in de map Logs van het spel. Alleen nodig om fouten te zoeken.
+Niet aangevinkt: alleen fouten worden vastgelegd."
+"KIND_DeliveryTruck","Bestelvoertuigen"
+"HINT_TRUCK","Toont alleen vrachtwagens die goederen van dit gebouw kunnen vervoeren.
+Een trekker staat voor de hele oplegger-combinatie, de oplegger hangt af van de goederen.
+
+Past de lading in geen enkele aangevinkte vrachtwagen, dan stuurt het spel zijn eigen.
+Vrachtwagens onderweg worden niet gewisseld.
+
+Voor kleinere leveringen is er de mod No Big Truck evo: die splitst ze waar zijn regels gelden."
+"SAME_TYPE","Zelfde type"
+"IN_CITY","In de stad"
+"IN_DISTRICT","In de wijk"
+"MISFIT","Het spel stuurde zijn eigen vrachtwagens"
+"TOO_BIG","De lading was te groot ({LOAD}), in de aangevinkte vrachtwagens past hoogstens {ROOM}."
+"WRONG_GOODS","De aangevinkte vrachtwagens mogen deze goederen niet vervoeren."
+"MISFIT_HINT","Vink ook een passende vrachtwagen aan als je ook voor deze leveringen wilt kiezen."
+"OPTIONS_VERSION","Modversie"
+"OPTIONS_VERSION_DESC","Vermeld deze als je een probleem meldt."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Opent de projectpagina in de browser: broncode en foutmeldingen."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Opent de pagina van deze mod op Paradox Mods in de browser."
+"OPTIONS_CITY","Deze stad"
+"OPTIONS_CLEAR","Alle keuzes wissen"
+"OPTIONS_CLEAR_DESC","Verwijdert de voertuigkeuze van alle gebouwen in de geladen stad. Daarna kiest het spel weer zoals altijd."
+"OPTIONS_CLEAR_CONFIRM","De voertuigkeuze van alle gebouwen in deze stad wissen?"
+"OPTIONS_SUPPORT","Ondersteuning"
+"OPTIONS_OPEN_LOG","Modlogboek openen"
+"OPTIONS_OPEN_LOG_DESC","Opent ServiceVehicleSelector.log. Voeg dit bestand toe als je een probleem meldt."
+"OPTIONS_OPEN_GAME_LOG","Spellogboek openen"
+"OPTIONS_OPEN_GAME_LOG_DESC","Opent Player.log, het logboek van het spel zelf."
+"HELP","Zo werkt het"
+"HELP_1","1. Klik in de stad op een dienstgebouw of een bedrijf, bijvoorbeeld een politiebureau, een winkel of een fabriek. Woongebouwen hebben geen voertuigkeuze."
+"HELP_2","2. Klik in het infovenster van het gebouw op het tabblad met de auto."
+"HELP_3","3. Open de lijst en vink een of meer voertuigen aan. Is er niets aangevinkt, dan kiest het spel zoals altijd."
+"HELP_4","4. Geparkeerde voertuigen wisselen meteen, voertuigen onderweg zodra ze terug zijn. Bestelvoertuigen wisselen bij de volgende levering."
+"HELP_5","5. Onder de lijst kun je de keuze naar een ander gebouw kopiëren of toepassen op alle gebouwen van hetzelfde type in de stad of de wijk. De keuze wordt met de stad opgeslagen."
+"CONFLICT_TITLE","Compatibiliteitswaarschuwing"
+"CONFLICT_NOTIFICATION","Conflict met Vehicle Controller gedetecteerd"
+"CONFLICT_SVS","Vehicle Controller is actief. Het kan ook de voertuigen van dienstgebouwen kiezen.
+
+Als beide mods een keuze voor hetzelfde gebouw hebben, wisselen ze de voertuigen steeds om. Het spel blijft werken, maar de keuzes botsen.
+
+Gebruik maar één oplossing: Vehicle Controller of Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (voertuigen van dienstgebouwen) is samen met Advanced Vehicle Options evo (voertuiginstellingen) een alternatief voor Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller is actief. Zijn voertuigkeuze voor dienstgebouwen botst met SVS evo.
+Gebruik er maar één."

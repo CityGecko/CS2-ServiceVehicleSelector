@@ -1,0 +1,84 @@
+"TAB","Járműválasztás"
+"SELECT","Járművek kiválasztása"
+"AUTOMATIC","A játék választ"
+"HINT","Jelölj be egy vagy több járművet ehhez az épülethez.
+Ha semmi sincs bejelölve, a játék választ, mint mindig.
+
+A parkoló járművek azonnal cserélődnek, az úton lévők a visszatérésük után.
+Ha egyik bejelölt jármű sem tud elvégezni egy feladatot, a játék küld egy sajátot."
+"AVO_OPEN","Megjelenítés az AVO-ban"
+"AVO_HINT","Megnyitja az Advanced Vehicle Options modot az első bejelölt járművel."
+"KIND_PoliceCar","Rendőrautók"
+"KIND_PoliceHelicopter","Rendőrségi helikopterek"
+"KIND_FireEngine","Tűzoltóautók"
+"KIND_FireHelicopter","Tűzoltó helikopterek"
+"KIND_Ambulance","Mentőautók"
+"KIND_MedicalHelicopter","Mentőhelikopterek"
+"KIND_Hearse","Halottaskocsik"
+"KIND_GarbageTruck","Kukásautók"
+"KIND_PostVan","Postai furgonok"
+"KIND_Maintenance","Karbantartó járművek"
+"KIND_PrisonVan","Rabszállítók"
+"KIND_EvacuationBus","Evakuációs buszok"
+"KIND_Taxi","Taxik"
+"TRANSFER","Járműválasztás"
+"COPY","Másolás"
+"COPY_HINT","Kimásolja az épület bejelölt járműveit."
+"PASTE","Beillesztés"
+"PASTE_HINT","Itt is a kimásolt járműveket használja, ha illenek ehhez az épülethez."
+"SAME_CITY","Azonos épületek a városban"
+"SAME_DISTRICT","Azonos épületek a kerületben"
+"APPLY","Alkalmazás: {0}"
+"APPLY_DONE","Mind egyforma"
+"APPLY_HINT","Lecseréli az összes többi, pontosan ilyen típusú épület választását."
+"OPTIONS_TAB","Általános"
+"OPTIONS_LOG","Részletes napló"
+"OPTIONS_LOG_DESC","Bejelölve: a választás minden módosítását és a kicserélt járműveket a ServiceVehicleSelector.log fájlba írja a játék Logs mappájában. Csak hibakereséshez kell.
+Nincs bejelölve: csak a hibák kerülnek a naplóba."
+"KIND_DeliveryTruck","Szállítójárművek"
+"HINT_TRUCK","Csak azokat a teherautókat mutatja, amelyek az épület áruit szállíthatják.
+A vontató az egész nyerges szerelvényt jelenti, a pótkocsi az árutól függ.
+
+Ha a rakomány egyik bejelölt teherautóba sem fér be, a játék a sajátját küldi.
+Az úton lévő teherautók nem cserélődnek.
+
+Kisebb szállítmányokhoz ott a No Big Truck evo mod: felosztja őket ott, ahol a szabályai érvényesek."
+"SAME_TYPE","Azonos típus"
+"IN_CITY","A városban"
+"IN_DISTRICT","A kerületben"
+"MISFIT","A játék a saját teherautóit küldte"
+"TOO_BIG","A rakomány túl nagy volt ({LOAD}), a bejelölt teherautókba legfeljebb {ROOM} fér."
+"WRONG_GOODS","A bejelölt teherautók nem szállíthatják ezt az árut."
+"MISFIT_HINT","Jelölj be egy megfelelő teherautót is, ha ezekhez a szállításokhoz is választani szeretnél."
+"OPTIONS_VERSION","A mod verziója"
+"OPTIONS_VERSION_DESC","Kérjük, add meg, ha hibát jelentesz."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Megnyitja a projekt oldalát a böngészőben: forráskód és hibajelentések."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Megnyitja a mod Paradox Mods-oldalát a böngészőben."
+"OPTIONS_CITY","Ez a város"
+"OPTIONS_CLEAR","Minden választás törlése"
+"OPTIONS_CLEAR_DESC","Eltávolítja a betöltött város összes épületének járműválasztását. Utána a játék választ, mint mindig."
+"OPTIONS_CLEAR_CONFIRM","Törlöd a város összes épületének járműválasztását?"
+"OPTIONS_SUPPORT","Támogatás"
+"OPTIONS_OPEN_LOG","A mod naplójának megnyitása"
+"OPTIONS_OPEN_LOG_DESC","Megnyitja a ServiceVehicleSelector.log fájlt. Kérjük, csatold, ha hibát jelentesz."
+"OPTIONS_OPEN_GAME_LOG","A játék naplójának megnyitása"
+"OPTIONS_OPEN_GAME_LOG_DESC","Megnyitja a Player.log fájlt, a játék saját naplóját."
+"HELP","Így működik"
+"HELP_1","1. Kattints a városban egy szolgáltató épületre vagy egy cégre, például egy rendőrségre, boltra vagy gyárra. A lakóépületeknél nincs járműválasztás."
+"HELP_2","2. Az épület információs paneljén kattints az autós fülre."
+"HELP_3","3. Nyisd meg a listát, és jelölj be egy vagy több járművet. Ha semmi sincs bejelölve, a játék választ, mint mindig."
+"HELP_4","4. A parkoló járművek azonnal cserélődnek, az úton lévők a visszatérésük után. A szállítójárművek a következő szállításnál cserélődnek."
+"HELP_5","5. A lista alatt átmásolhatod a választást egy másik épületbe, vagy alkalmazhatod a város vagy a kerület összes azonos típusú épületére. A választás a várossal együtt mentődik."
+"CONFLICT_TITLE","Kompatibilitási figyelmeztetés"
+"CONFLICT_NOTIFICATION","Ütközés észlelve a Vehicle Controllerrel"
+"CONFLICT_SVS","A Vehicle Controller aktív. Ki tudja választani a szolgáltatási épületek járműveit is.
+
+Ha mindkét modnak van választása ugyanarra az épületre, folyton cserélik a járműveit. A játék tovább fut, de a választások ütköznek.
+
+Csak az egyik megoldást használd: a Vehicle Controllert vagy az SVS evót.
+
+Az Service Vehicle Selector evo (szolgáltatási épületek járművei) az Advanced Vehicle Options evóval (járműbeállítások) együtt alternatívát jelent a Vehicle Controllerre."
+"OPTIONS_VEHICLE_CONTROLLER","A Vehicle Controller aktív. A szolgáltatási épületekre vonatkozó járműválasztása ütközik az SVS evóval.
+Csak az egyiket használd."

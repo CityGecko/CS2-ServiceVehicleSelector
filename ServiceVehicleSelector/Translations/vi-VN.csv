@@ -1,0 +1,84 @@
+"TAB","Chọn phương tiện"
+"SELECT","Chọn các phương tiện"
+"AUTOMATIC","Trò chơi tự chọn"
+"HINT","Đánh dấu một hoặc nhiều phương tiện cho tòa nhà này.
+Nếu không đánh dấu gì, trò chơi chọn như bình thường.
+
+Xe đang đỗ được đổi ngay, xe đang chạy được đổi khi quay về.
+Nếu không phương tiện nào đã đánh dấu làm được một nhiệm vụ, trò chơi sẽ cử xe của mình."
+"AVO_OPEN","Hiện trong AVO"
+"AVO_HINT","Mở Advanced Vehicle Options với phương tiện đầu tiên đã đánh dấu."
+"KIND_PoliceCar","Xe cảnh sát"
+"KIND_PoliceHelicopter","Trực thăng cảnh sát"
+"KIND_FireEngine","Xe cứu hỏa"
+"KIND_FireHelicopter","Trực thăng chữa cháy"
+"KIND_Ambulance","Xe cứu thương"
+"KIND_MedicalHelicopter","Trực thăng y tế"
+"KIND_Hearse","Xe tang"
+"KIND_GarbageTruck","Xe rác"
+"KIND_PostVan","Xe bưu chính"
+"KIND_Maintenance","Xe bảo trì"
+"KIND_PrisonVan","Xe chở tù nhân"
+"KIND_EvacuationBus","Xe buýt sơ tán"
+"KIND_Taxi","Taxi"
+"TRANSFER","Chọn phương tiện"
+"COPY","Sao chép"
+"COPY_HINT","Sao chép các phương tiện đã đánh dấu của tòa nhà này."
+"PASTE","Dán"
+"PASTE_HINT","Dùng các phương tiện đã sao chép tại đây, nếu phù hợp với tòa nhà này."
+"SAME_CITY","Tòa nhà giống nhau trong thành phố"
+"SAME_DISTRICT","Tòa nhà giống nhau trong quận"
+"APPLY","Áp dụng cho {0}"
+"APPLY_DONE","Tất cả giống nhau"
+"APPLY_HINT","Thay lựa chọn của mọi tòa nhà khác thuộc đúng loại này."
+"OPTIONS_TAB","Chung"
+"OPTIONS_LOG","Nhật ký chi tiết"
+"OPTIONS_LOG_DESC","Chọn: ghi mọi thay đổi lựa chọn và các xe đã đổi vào ServiceVehicleSelector.log trong thư mục Logs của trò chơi. Chỉ cần khi tìm lỗi.
+Không chọn: chỉ ghi lại lỗi."
+"KIND_DeliveryTruck","Xe giao hàng"
+"HINT_TRUCK","Chỉ hiện các xe tải chở được hàng của tòa nhà này.
+Một đầu kéo đại diện cho cả xe đầu kéo, rơ moóc tùy theo loại hàng.
+
+Nếu hàng không vừa xe tải nào đã đánh dấu, trò chơi sẽ cử xe của mình.
+Xe tải đang chạy không bị đổi.
+
+Để có các chuyến giao nhỏ hơn, hãy dùng mod No Big Truck evo: mod này chia nhỏ chuyến hàng ở nơi quy tắc của nó áp dụng."
+"SAME_TYPE","Cùng loại"
+"IN_CITY","Trong thành phố"
+"IN_DISTRICT","Trong quận"
+"MISFIT","Trò chơi đã cử xe tải của mình"
+"TOO_BIG","Hàng quá nhiều ({LOAD}), các xe tải đã đánh dấu chở tối đa {ROOM}."
+"WRONG_GOODS","Các xe tải đã đánh dấu không được chở loại hàng này."
+"MISFIT_HINT","Hãy đánh dấu thêm một xe tải phù hợp nếu bạn cũng muốn chọn xe cho các chuyến này."
+"OPTIONS_VERSION","Phiên bản mod"
+"OPTIONS_VERSION_DESC","Vui lòng cho biết khi báo lỗi."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Mở trang dự án trong trình duyệt: mã nguồn và báo lỗi."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Mở trang của mod này trên Paradox Mods trong trình duyệt."
+"OPTIONS_CITY","Thành phố này"
+"OPTIONS_CLEAR","Xóa mọi lựa chọn"
+"OPTIONS_CLEAR_DESC","Xóa lựa chọn phương tiện của mọi tòa nhà trong thành phố đang mở. Sau đó trò chơi chọn như bình thường."
+"OPTIONS_CLEAR_CONFIRM","Xóa lựa chọn phương tiện của mọi tòa nhà trong thành phố này?"
+"OPTIONS_SUPPORT","Hỗ trợ"
+"OPTIONS_OPEN_LOG","Mở nhật ký của mod"
+"OPTIONS_OPEN_LOG_DESC","Mở ServiceVehicleSelector.log. Vui lòng đính kèm tệp này khi báo lỗi."
+"OPTIONS_OPEN_GAME_LOG","Mở nhật ký trò chơi"
+"OPTIONS_OPEN_GAME_LOG_DESC","Mở Player.log, nhật ký của chính trò chơi."
+"HELP","Cách sử dụng"
+"HELP_1","1. Nhấp vào một tòa nhà dịch vụ hoặc một công ty trong thành phố, ví dụ đồn cảnh sát, cửa hàng hoặc nhà máy. Nhà ở không có phần chọn phương tiện."
+"HELP_2","2. Trong bảng thông tin của tòa nhà, nhấp vào thẻ có hình ô tô."
+"HELP_3","3. Mở danh sách và đánh dấu một hoặc nhiều phương tiện. Nếu không đánh dấu gì, trò chơi chọn như bình thường."
+"HELP_4","4. Xe đang đỗ được đổi ngay, xe đang chạy được đổi khi quay về. Xe giao hàng được đổi ở lần giao tiếp theo."
+"HELP_5","5. Bên dưới danh sách, bạn có thể sao chép lựa chọn sang tòa nhà khác hoặc áp dụng cho mọi tòa nhà cùng loại trong thành phố hoặc trong quận. Lựa chọn được lưu cùng thành phố."
+"CONFLICT_TITLE","Cảnh báo tương thích"
+"CONFLICT_NOTIFICATION","Phát hiện xung đột với Vehicle Controller"
+"CONFLICT_SVS","Vehicle Controller đang bật. Mod này cũng có thể chọn phương tiện cho các công trình dịch vụ.
+
+Nếu cả hai mod đều có lựa chọn cho cùng một công trình, chúng sẽ liên tục đổi phương tiện của công trình đó. Trò chơi vẫn chạy, nhưng các lựa chọn xung đột với nhau.
+
+Chỉ dùng một lựa chọn: Vehicle Controller hoặc Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (phương tiện của công trình dịch vụ) cùng với Advanced Vehicle Options evo (cài đặt phương tiện) là một lựa chọn thay thế cho Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller đang bật. Việc chọn phương tiện cho công trình dịch vụ của nó xung đột với SVS evo.
+Chỉ dùng một trong hai."

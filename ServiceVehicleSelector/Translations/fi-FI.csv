@@ -1,0 +1,84 @@
+"TAB","Ajoneuvojen valinta"
+"SELECT","Valitse ajoneuvot"
+"AUTOMATIC","Peli valitsee"
+"HINT","Rastita tälle rakennukselle yksi tai useampi ajoneuvo.
+Jos mitään ei ole rastitettu, peli valitsee tavalliseen tapaan.
+
+Pysäköidyt ajoneuvot vaihtuvat heti, liikkeellä olevat palattuaan.
+Jos mikään rastitettu ajoneuvo ei pysty hoitamaan tehtävää, peli lähettää oman ajoneuvonsa."
+"AVO_OPEN","Näytä AVOssa"
+"AVO_HINT","Avaa Advanced Vehicle Optionsin ensimmäisen rastitetun ajoneuvon kohdalta."
+"KIND_PoliceCar","Poliisiautot"
+"KIND_PoliceHelicopter","Poliisihelikopterit"
+"KIND_FireEngine","Paloautot"
+"KIND_FireHelicopter","Sammutushelikopterit"
+"KIND_Ambulance","Ambulanssit"
+"KIND_MedicalHelicopter","Lääkintähelikopterit"
+"KIND_Hearse","Ruumisautot"
+"KIND_GarbageTruck","Jäteautot"
+"KIND_PostVan","Postiautot"
+"KIND_Maintenance","Huoltoajoneuvot"
+"KIND_PrisonVan","Vankiautot"
+"KIND_EvacuationBus","Evakuointibussit"
+"KIND_Taxi","Taksit"
+"TRANSFER","Ajoneuvojen valinta"
+"COPY","Kopioi"
+"COPY_HINT","Kopioi tämän rakennuksen rastitetut ajoneuvot."
+"PASTE","Liitä"
+"PASTE_HINT","Käyttää kopioituja ajoneuvoja täällä, jos ne sopivat tähän rakennukseen."
+"SAME_CITY","Samat rakennukset kaupungissa"
+"SAME_DISTRICT","Samat rakennukset kaupunginosassa"
+"APPLY","Käytä kohteisiin: {0}"
+"APPLY_DONE","Kaikki samanlaisia"
+"APPLY_HINT","Korvaa kaikkien muiden täsmälleen samantyyppisten rakennusten valinnan."
+"OPTIONS_TAB","Yleiset"
+"OPTIONS_LOG","Yksityiskohtainen loki"
+"OPTIONS_LOG_DESC","Valittu: kirjoittaa jokaisen valinnan muutoksen ja vaihdetut ajoneuvot tiedostoon ServiceVehicleSelector.log pelin Logs-kansioon. Tarvitaan vain virheiden etsimiseen.
+Ei valittu: vain virheet kirjataan."
+"KIND_DeliveryTruck","Jakeluajoneuvot"
+"HINT_TRUCK","Näyttää vain kuorma-autot, jotka voivat kuljettaa tämän rakennuksen tavaroita.
+Vetoauto tarkoittaa koko puoliperävaunuyhdistelmää, ja perävaunu määräytyy tavaran mukaan.
+
+Jos kuorma ei mahdu mihinkään rastitettuun autoon, peli lähettää oman autonsa.
+Liikkeellä olevia autoja ei vaihdeta.
+
+Pienempiä toimituksia varten on modi No Big Truck evo: se jakaa ne siellä, missä sen säännöt ovat voimassa."
+"SAME_TYPE","Sama tyyppi"
+"IN_CITY","Kaupungissa"
+"IN_DISTRICT","Kaupunginosassa"
+"MISFIT","Peli lähetti omat kuorma-autonsa"
+"TOO_BIG","Kuorma oli liian suuri ({LOAD}), rastitettuihin autoihin mahtuu enintään {ROOM}."
+"WRONG_GOODS","Rastitetut kuorma-autot eivät saa kuljettaa tätä tavaraa."
+"MISFIT_HINT","Rastita myös sopiva kuorma-auto, jos haluat valita näillekin toimituksille."
+"OPTIONS_VERSION","Modin versio"
+"OPTIONS_VERSION_DESC","Mainitse se, kun ilmoitat ongelmasta."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Avaa projektin sivun selaimessa: lähdekoodi ja virheilmoitukset."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Avaa tämän modin Paradox Mods -sivun selaimessa."
+"OPTIONS_CITY","Tämä kaupunki"
+"OPTIONS_CLEAR","Tyhjennä kaikki valinnat"
+"OPTIONS_CLEAR_DESC","Poistaa ladatun kaupungin kaikkien rakennusten ajoneuvovalinnat. Sen jälkeen peli valitsee tavalliseen tapaan."
+"OPTIONS_CLEAR_CONFIRM","Tyhjennetäänkö tämän kaupungin kaikkien rakennusten ajoneuvovalinnat?"
+"OPTIONS_SUPPORT","Tuki"
+"OPTIONS_OPEN_LOG","Avaa modin loki"
+"OPTIONS_OPEN_LOG_DESC","Avaa tiedoston ServiceVehicleSelector.log. Liitä tämä tiedosto mukaan, kun ilmoitat ongelmasta."
+"OPTIONS_OPEN_GAME_LOG","Avaa pelin loki"
+"OPTIONS_OPEN_GAME_LOG_DESC","Avaa tiedoston Player.log eli pelin oman lokin."
+"HELP","Näin se toimii"
+"HELP_1","1. Napsauta kaupungissa palvelurakennusta tai yritystä, esimerkiksi poliisiasemaa, kauppaa tai tehdasta. Asuinrakennuksilla ei ole ajoneuvovalintaa."
+"HELP_2","2. Napsauta rakennuksen tietopaneelissa välilehteä, jossa on auto."
+"HELP_3","3. Avaa luettelo ja rastita yksi tai useampi ajoneuvo. Jos mitään ei ole rastitettu, peli valitsee tavalliseen tapaan."
+"HELP_4","4. Pysäköidyt ajoneuvot vaihtuvat heti, liikkeellä olevat palattuaan. Jakeluajoneuvot vaihtuvat seuraavan toimituksen yhteydessä."
+"HELP_5","5. Luettelon alla voit kopioida valinnan toiseen rakennukseen tai käyttää sitä kaikissa samantyyppisissä rakennuksissa kaupungissa tai kaupunginosassa. Valinta tallennetaan kaupungin mukana."
+"CONFLICT_TITLE","Yhteensopivuusvaroitus"
+"CONFLICT_NOTIFICATION","Ristiriita Vehicle Controllerin kanssa havaittu"
+"CONFLICT_SVS","Vehicle Controller on käytössä. Se voi myös valita palvelurakennusten ajoneuvot.
+
+Jos molemmilla modeilla on valinta samalle rakennukselle, ne vaihtavat sen ajoneuvoja jatkuvasti. Peli toimii edelleen, mutta valinnat ovat ristiriidassa.
+
+Käytä vain yhtä ratkaisua: Vehicle Controlleria tai Service Vehicle Selector evoa.
+
+Service Vehicle Selector evo (palvelurakennusten ajoneuvot) on yhdessä Advanced Vehicle Options evon (ajoneuvoasetukset) kanssa vaihtoehto Vehicle Controllerille."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller on käytössä. Sen palvelurakennusten ajoneuvovalinta on ristiriidassa SVS evon kanssa.
+Käytä vain toista niistä."

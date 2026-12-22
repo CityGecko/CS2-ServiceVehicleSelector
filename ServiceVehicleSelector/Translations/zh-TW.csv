@@ -1,0 +1,84 @@
+"TAB","車輛選擇"
+"SELECT","選擇車輛"
+"AUTOMATIC","由遊戲選擇"
+"HINT","為此建築勾選一種或多種車輛。
+未勾選時，遊戲照常選擇。
+
+停放的車輛會立即更換，行駛中的車輛返回後更換。
+如果勾選的車輛都無法完成某項任務，遊戲會派出自己的車輛。"
+"AVO_OPEN","在 AVO 中顯示"
+"AVO_HINT","開啟 Advanced Vehicle Options 並顯示第一種勾選的車輛。"
+"KIND_PoliceCar","警車"
+"KIND_PoliceHelicopter","警用直升機"
+"KIND_FireEngine","消防車"
+"KIND_FireHelicopter","消防直升機"
+"KIND_Ambulance","救護車"
+"KIND_MedicalHelicopter","醫療直升機"
+"KIND_Hearse","靈車"
+"KIND_GarbageTruck","垃圾車"
+"KIND_PostVan","郵遞車"
+"KIND_Maintenance","維護車輛"
+"KIND_PrisonVan","監獄車"
+"KIND_EvacuationBus","疏散公車"
+"KIND_Taxi","計程車"
+"TRANSFER","車輛選擇"
+"COPY","複製"
+"COPY_HINT","複製此建築勾選的車輛。"
+"PASTE","貼上"
+"PASTE_HINT","在此使用複製的車輛，僅限適合此建築的車輛。"
+"SAME_CITY","城市中的相同建築"
+"SAME_DISTRICT","行政區中的相同建築"
+"APPLY","套用到 {0} 座"
+"APPLY_DONE","全部相同"
+"APPLY_HINT","取代所有其他完全相同類型建築的選擇。"
+"OPTIONS_TAB","綜合"
+"OPTIONS_LOG","詳細記錄"
+"OPTIONS_LOG_DESC","勾選：將每次選擇變更和更換的車輛寫入遊戲 Logs 資料夾中的 ServiceVehicleSelector.log。僅在排查問題時需要。
+不勾選：僅記錄錯誤。"
+"KIND_DeliveryTruck","送貨車輛"
+"HINT_TRUCK","僅顯示能運送此建築貨物的卡車。
+牽引車代表整輛半掛式卡車，拖車由貨物決定。
+
+如果貨物裝不進任何勾選的卡車，遊戲會派出自己的卡車。
+行駛中的卡車不會更換。
+
+如需較小的運送量，可使用模組 No Big Truck evo：它會在其規則適用的地方拆分運送。"
+"SAME_TYPE","相同類型"
+"IN_CITY","城市中"
+"IN_DISTRICT","行政區中"
+"MISFIT","遊戲派出了自己的卡車"
+"TOO_BIG","貨物太多（{LOAD}），勾選的卡車最多可裝 {ROOM}。"
+"WRONG_GOODS","勾選的卡車不能運送這種貨物。"
+"MISFIT_HINT","如果也想為這些運送選擇車輛，請再勾選一種合適的卡車。"
+"OPTIONS_VERSION","模組版本"
+"OPTIONS_VERSION_DESC","回報問題時請註明。"
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","在瀏覽器中開啟專案頁面：原始碼和錯誤回報。"
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","在瀏覽器中開啟此模組的 Paradox Mods 頁面。"
+"OPTIONS_CITY","此城市"
+"OPTIONS_CLEAR","清除所有選擇"
+"OPTIONS_CLEAR_DESC","移除已載入城市中所有建築的車輛選擇。之後遊戲照常選擇。"
+"OPTIONS_CLEAR_CONFIRM","要清除此城市中所有建築的車輛選擇嗎？"
+"OPTIONS_SUPPORT","支援"
+"OPTIONS_OPEN_LOG","開啟模組記錄"
+"OPTIONS_OPEN_LOG_DESC","開啟 ServiceVehicleSelector.log。回報問題時請附上此檔案。"
+"OPTIONS_OPEN_GAME_LOG","開啟遊戲記錄"
+"OPTIONS_OPEN_GAME_LOG_DESC","開啟 Player.log，即遊戲本身的記錄。"
+"HELP","使用方法"
+"HELP_1","1. 在城市中點擊服務建築或公司，例如警察局、商店或工廠。住宅建築沒有車輛選擇。"
+"HELP_2","2. 在建築的資訊面板中，點擊有汽車圖示的分頁。"
+"HELP_3","3. 開啟清單並勾選一種或多種車輛。未勾選時，遊戲照常選擇。"
+"HELP_4","4. 停放的車輛會立即更換，行駛中的車輛返回後更換。送貨車輛在下次送貨時更換。"
+"HELP_5","5. 在清單下方，您可以將選擇複製到另一座建築，或套用到城市或行政區中所有相同類型的建築。選擇會隨城市一起儲存。"
+"CONFLICT_TITLE","相容性警告"
+"CONFLICT_NOTIFICATION","偵測到與 Vehicle Controller 的衝突"
+"CONFLICT_SVS","Vehicle Controller 已啟用。它也能選擇服務建築的車輛。
+
+如果兩個模組對同一建築都有選擇，它們會不斷互換該建築的車輛。遊戲仍可執行，但選擇會互相衝突。
+
+請只選一種：Vehicle Controller 或 Service Vehicle Selector evo。
+
+Service Vehicle Selector evo（服務建築的車輛）與 Advanced Vehicle Options evo（車輛設定）一起可以取代 Vehicle Controller。"
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller 已啟用。它為服務建築選擇車輛的功能與 SVS evo 衝突。
+請只使用其中一個。"

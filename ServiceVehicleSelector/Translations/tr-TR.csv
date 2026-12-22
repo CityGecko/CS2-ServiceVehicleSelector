@@ -1,0 +1,84 @@
+"TAB","Araç seçimi"
+"SELECT","Araçları seç"
+"AUTOMATIC","Oyun seçer"
+"HINT","Bu bina için bir veya daha fazla araç işaretleyin.
+Hiçbir şey işaretli değilse oyun her zamanki gibi seçer.
+
+Park hâlindeki araçlar hemen, yoldaki araçlar dönünce değişir.
+İşaretli araçların hiçbiri bir görevi yapamıyorsa oyun kendi aracını gönderir."
+"AVO_OPEN","AVO'da göster"
+"AVO_HINT","Advanced Vehicle Options'ı işaretli ilk araçla açar."
+"KIND_PoliceCar","Polis araçları"
+"KIND_PoliceHelicopter","Polis helikopterleri"
+"KIND_FireEngine","İtfaiye araçları"
+"KIND_FireHelicopter","Yangın söndürme helikopterleri"
+"KIND_Ambulance","Ambulanslar"
+"KIND_MedicalHelicopter","Ambulans helikopterler"
+"KIND_Hearse","Cenaze araçları"
+"KIND_GarbageTruck","Çöp kamyonları"
+"KIND_PostVan","Posta araçları"
+"KIND_Maintenance","Bakım araçları"
+"KIND_PrisonVan","Mahkûm nakil araçları"
+"KIND_EvacuationBus","Tahliye otobüsleri"
+"KIND_Taxi","Taksiler"
+"TRANSFER","Araç seçimi"
+"COPY","Kopyala"
+"COPY_HINT","Bu binanın işaretli araçlarını kopyalar."
+"PASTE","Yapıştır"
+"PASTE_HINT","Kopyalanan araçları, bu binaya uygunlarsa burada kullanır."
+"SAME_CITY","Şehirdeki aynı binalar"
+"SAME_DISTRICT","Bölgedeki aynı binalar"
+"APPLY","{0} binaya uygula"
+"APPLY_DONE","Hepsi aynı"
+"APPLY_HINT","Tam olarak bu türdeki diğer tüm binaların seçimini değiştirir."
+"OPTIONS_TAB","Genel"
+"OPTIONS_LOG","Ayrıntılı günlük"
+"OPTIONS_LOG_DESC","İşaretli: her seçim değişikliğini ve değiştirilen araçları oyunun Logs klasöründeki ServiceVehicleSelector.log dosyasına yazar. Yalnızca hata ararken gerekir.
+İşaretsiz: yalnızca hatalar kaydedilir."
+"KIND_DeliveryTruck","Teslimat araçları"
+"HINT_TRUCK","Yalnızca bu binanın mallarını taşıyabilen kamyonları gösterir.
+Çekici, tüm tırı temsil eder; dorse mala göre belirlenir.
+
+Yük işaretli kamyonların hiçbirine sığmazsa oyun kendi kamyonunu gönderir.
+Yoldaki kamyonlar değiştirilmez.
+
+Daha küçük teslimatlar için No Big Truck evo modu var: Kurallarının geçerli olduğu yerlerde teslimatları böler."
+"SAME_TYPE","Aynı tür"
+"IN_CITY","Şehirde"
+"IN_DISTRICT","Bölgede"
+"MISFIT","Oyun kendi kamyonlarını gönderdi"
+"TOO_BIG","Yük çok büyüktü ({LOAD}), işaretli kamyonlar en fazla {ROOM} alır."
+"WRONG_GOODS","İşaretli kamyonlar bu malı taşıyamaz."
+"MISFIT_HINT","Bu teslimatlar için de seçim yapmak isterseniz uygun bir kamyon daha işaretleyin."
+"OPTIONS_VERSION","Mod sürümü"
+"OPTIONS_VERSION_DESC","Sorun bildirirken lütfen belirtin."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Proje sayfasını tarayıcıda açar: kaynak kodu ve hata bildirimleri."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Bu modun Paradox Mods sayfasını tarayıcıda açar."
+"OPTIONS_CITY","Bu şehir"
+"OPTIONS_CLEAR","Tüm seçimleri temizle"
+"OPTIONS_CLEAR_DESC","Yüklü şehirdeki tüm binaların araç seçimini kaldırır. Ardından oyun her zamanki gibi seçer."
+"OPTIONS_CLEAR_CONFIRM","Bu şehirdeki tüm binaların araç seçimi temizlensin mi?"
+"OPTIONS_SUPPORT","Destek"
+"OPTIONS_OPEN_LOG","Mod günlüğünü aç"
+"OPTIONS_OPEN_LOG_DESC","ServiceVehicleSelector.log dosyasını açar. Sorun bildirirken lütfen bu dosyayı ekleyin."
+"OPTIONS_OPEN_GAME_LOG","Oyun günlüğünü aç"
+"OPTIONS_OPEN_GAME_LOG_DESC","Oyunun kendi günlüğü olan Player.log dosyasını açar."
+"HELP","Nasıl kullanılır"
+"HELP_1","1. Şehirde bir hizmet binasına veya bir işletmeye tıklayın, örneğin bir polis karakoluna, mağazaya ya da fabrikaya. Konut binalarında araç seçimi yoktur."
+"HELP_2","2. Binanın bilgi panelinde araba simgeli sekmeye tıklayın."
+"HELP_3","3. Listeyi açın ve bir veya daha fazla araç işaretleyin. Hiçbir şey işaretli değilse oyun her zamanki gibi seçer."
+"HELP_4","4. Park hâlindeki araçlar hemen, yoldaki araçlar dönünce değişir. Teslimat araçları bir sonraki teslimatta değişir."
+"HELP_5","5. Listenin altından seçimi başka bir binaya kopyalayabilir veya şehirdeki ya da bölgedeki aynı türden tüm binalara uygulayabilirsiniz. Seçim şehirle birlikte kaydedilir."
+"CONFLICT_TITLE","Uyumluluk uyarısı"
+"CONFLICT_NOTIFICATION","Vehicle Controller ile çakışma algılandı"
+"CONFLICT_SVS","Vehicle Controller etkin. Hizmet binalarının araçlarını da seçebilir.
+
+İki modun da aynı bina için bir seçimi varsa, binanın araçlarını sürekli değiştirirler. Oyun çalışmaya devam eder, ancak seçimler çakışır.
+
+Yalnızca birini kullanın: Vehicle Controller ya da Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (hizmet binalarının araçları), Advanced Vehicle Options evo (araç ayarları) ile birlikte Vehicle Controller'a bir alternatiftir."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller etkin. Hizmet binaları için araç seçimi SVS evo ile çakışır.
+Yalnızca birini kullanın."

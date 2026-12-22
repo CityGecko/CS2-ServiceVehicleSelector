@@ -1,0 +1,84 @@
+"TAB","Alegerea vehiculelor"
+"SELECT","Selectează vehicule"
+"AUTOMATIC","Alege jocul"
+"HINT","Bifează unul sau mai multe vehicule pentru această clădire.
+Dacă nu este bifat nimic, jocul alege ca de obicei.
+
+Vehiculele parcate se schimbă imediat, cele de pe drum după ce se întorc.
+Dacă niciun vehicul bifat nu poate face o misiune, jocul trimite unul de-al lui."
+"AVO_OPEN","Arată în AVO"
+"AVO_HINT","Deschide Advanced Vehicle Options cu primul vehicul bifat."
+"KIND_PoliceCar","Mașini de poliție"
+"KIND_PoliceHelicopter","Elicoptere de poliție"
+"KIND_FireEngine","Mașini de pompieri"
+"KIND_FireHelicopter","Elicoptere de pompieri"
+"KIND_Ambulance","Ambulanțe"
+"KIND_MedicalHelicopter","Elicoptere medicale"
+"KIND_Hearse","Mașini mortuare"
+"KIND_GarbageTruck","Mașini de gunoi"
+"KIND_PostVan","Dube poștale"
+"KIND_Maintenance","Vehicule de întreținere"
+"KIND_PrisonVan","Dube de închisoare"
+"KIND_EvacuationBus","Autobuze de evacuare"
+"KIND_Taxi","Taxiuri"
+"TRANSFER","Alegerea vehiculelor"
+"COPY","Copiază"
+"COPY_HINT","Copiază vehiculele bifate ale acestei clădiri."
+"PASTE","Lipește"
+"PASTE_HINT","Folosește aici vehiculele copiate, dacă se potrivesc acestei clădiri."
+"SAME_CITY","Clădiri identice din oraș"
+"SAME_DISTRICT","Clădiri identice din district"
+"APPLY","Aplică la {0}"
+"APPLY_DONE","Toate la fel"
+"APPLY_HINT","Înlocuiește alegerea tuturor celorlalte clădiri exact de acest tip."
+"OPTIONS_TAB","General"
+"OPTIONS_LOG","Jurnal detaliat"
+"OPTIONS_LOG_DESC","Bifat: scrie fiecare schimbare a unei alegeri și vehiculele înlocuite în ServiceVehicleSelector.log, în dosarul Logs al jocului. Este necesar doar pentru căutarea erorilor.
+Nebifat: se înregistrează doar erorile."
+"KIND_DeliveryTruck","Vehicule de livrare"
+"HINT_TRUCK","Arată doar camioanele care pot transporta mărfuri ale acestei clădiri.
+Un cap tractor reprezintă tot autotrenul, remorca depinde de marfă.
+
+Dacă încărcătura nu încape în niciun camion bifat, jocul îl trimite pe al lui.
+Camioanele de pe drum nu se schimbă.
+
+Pentru livrări mai mici folosește modul No Big Truck evo: le împarte acolo unde se aplică regulile lui."
+"SAME_TYPE","Același tip"
+"IN_CITY","În oraș"
+"IN_DISTRICT","În district"
+"MISFIT","Jocul a trimis propriile camioane"
+"TOO_BIG","Încărcătura a fost prea mare ({LOAD}), în camioanele bifate încap cel mult {ROOM}."
+"WRONG_GOODS","Camioanele bifate nu pot transporta această marfă."
+"MISFIT_HINT","Bifează și un camion potrivit dacă vrei să alegi și pentru aceste livrări."
+"OPTIONS_VERSION","Versiunea modului"
+"OPTIONS_VERSION_DESC","Te rugăm să o menționezi când raportezi o problemă."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Deschide pagina proiectului în browser: cod sursă și raportarea erorilor."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Deschide pagina acestui mod de pe Paradox Mods în browser."
+"OPTIONS_CITY","Acest oraș"
+"OPTIONS_CLEAR","Șterge toate alegerile"
+"OPTIONS_CLEAR_DESC","Elimină alegerea vehiculelor pentru toate clădirile din orașul încărcat. Apoi jocul alege ca de obicei."
+"OPTIONS_CLEAR_CONFIRM","Ștergi alegerea vehiculelor pentru toate clădirile din acest oraș?"
+"OPTIONS_SUPPORT","Asistență"
+"OPTIONS_OPEN_LOG","Deschide jurnalul modului"
+"OPTIONS_OPEN_LOG_DESC","Deschide ServiceVehicleSelector.log. Te rugăm să atașezi acest fișier când raportezi o problemă."
+"OPTIONS_OPEN_GAME_LOG","Deschide jurnalul jocului"
+"OPTIONS_OPEN_GAME_LOG_DESC","Deschide Player.log, jurnalul jocului."
+"HELP","Cum se folosește"
+"HELP_1","1. Fă clic în oraș pe o clădire de servicii sau pe o firmă, de exemplu o secție de poliție, un magazin sau o fabrică. Clădirile rezidențiale nu au alegere de vehicule."
+"HELP_2","2. În panoul de informații al clădirii, fă clic pe fila cu mașina."
+"HELP_3","3. Deschide lista și bifează unul sau mai multe vehicule. Dacă nu este bifat nimic, jocul alege ca de obicei."
+"HELP_4","4. Vehiculele parcate se schimbă imediat, cele de pe drum după ce se întorc. Vehiculele de livrare se schimbă la următoarea livrare."
+"HELP_5","5. Sub listă poți copia alegerea în altă clădire sau o poți aplica tuturor clădirilor de același tip din oraș sau din district. Alegerea se salvează cu orașul."
+"CONFLICT_TITLE","Avertisment de compatibilitate"
+"CONFLICT_NOTIFICATION","Conflict cu Vehicle Controller detectat"
+"CONFLICT_SVS","Vehicle Controller este activ. Poate alege și vehiculele clădirilor de servicii.
+
+Dacă ambele moduri au o alegere pentru aceeași clădire, îi schimbă mereu vehiculele. Jocul continuă să ruleze, dar alegerile intră în conflict.
+
+Folosește o singură variantă: Vehicle Controller sau Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (vehiculele clădirilor de servicii) împreună cu Advanced Vehicle Options evo (setările vehiculelor) este o alternativă la Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller este activ. Alegerea vehiculelor pentru clădirile de servicii intră în conflict cu SVS evo.
+Folosește doar unul dintre ele."

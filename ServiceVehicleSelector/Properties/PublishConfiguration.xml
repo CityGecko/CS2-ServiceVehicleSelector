@@ -1,0 +1,95 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="Service Vehicle Selector evo" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="Choose which vehicles a service building sends out" />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="This is a long description" /-->
+	<LongDescription>
+Choose which vehicles a building sends out. European police cars in the old town, American ones downtown, only the big fire engine at the main station: tick what you like, building by building. It works like the vehicle choice of transport lines.
+
+In honour of BloodyPenguin
+This mod carries its name in honour of BloodyPenguin, veteran of Cities: Skylines modding and author of the original Service Vehicle Selector: https://github.com/bloodypenguin/Skylines-ServiceVehicleSelector
+Thank you for the idea and for years of great mods! This mod is written from scratch for Cities: Skylines II, contains no code of the original and is not made or endorsed by BloodyPenguin.
+
+How it works
+- Click a service building or a company and open the tab with the car in its info panel.
+- Open the list and tick one or more vehicles. Nothing ticked: the game chooses as usual.
+- Parked vehicles change right away, vehicles on the road when they are back. Delivery trucks change with the next delivery.
+- Copy the choice to another building, or apply it to all buildings of the same type in the city or the district.
+- The choice is saved with the city.
+
+Which buildings
+- Services: police, fire and rescue, healthcare, deathcare, garbage, post, road and park maintenance, prisons, emergency shelters and taxi depots. Helicopters too.
+- Delivery trucks: shops, factories, warehouses, cargo stations, garbage and post facilities.
+- Not covered: residential buildings, machines that work on site, and buses, trams, trains, ships and planes. For lines the game has its own choice.
+
+Which vehicles
+- Everything the game could use for this building, European and North American, and vehicles from mods.
+- The choice grows with every new vehicle in the game. For some services there are only a few so far.
+- Vehicles you have not unlocked yet are missing.
+
+Delivery trucks
+- The list shows only trucks that can carry goods of this building, and how much each one takes.
+- No goods get lost: if the load does not fit in a ticked truck, the game sends its own. The tab then tells you which goods and why.
+- A tractor unit stands for the whole semi-trailer, the trailer follows from the goods.
+
+Works well with
+- Advanced Vehicle Options evo: a button opens the ticked vehicle there. Vehicles switched off in AVO are not in the list.
+- No Big Truck evo: it splits big deliveries into smaller ones where its rules apply. A small truck never becomes a semi-trailer.
+Neither of them is required.
+
+FAQ
+- Can a service stop because of my choice? No. If no ticked vehicle can do a job, for example clear snow, the game sends one of its own.
+- I ticked a vehicle and still see others. Vehicles on the road finish their job first.
+- Do I get more vehicles? No, only other ones. The number belongs to the building.
+- A mod vehicle I ticked is gone. The mod skips it and uses it again when it is back.
+- Do I lose my city without the mod? No. The city loads without it and the game chooses all vehicles again.
+- How do I start over? Options, "Clear all choices".
+
+Languages
+23 languages. English and German are checked by the author, the others are machine translated. Corrections are welcome.
+
+Source code: GitHub, GNU General Public License v3 or later.
+
+AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icon of the tab were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/01-info-panel.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/02-mix-eu-na.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/03-delivery-trucks-list.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/04-delivery-trucks.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/05-options.jpg" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.0.0" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+First release.
+- Choose one or more vehicles for each service building and each company, in a tab of the info panel.
+- Copy the choice, or apply it to all buildings of the same type in the city or the district.
+- Delivery trucks with their capacity, and a note when the game had to send its own truck.
+- European, North American and mod vehicles.
+- Works together with Advanced Vehicle Options evo and No Big Truck evo.
+- 23 languages.
+
+In honour of BloodyPenguin, author of the original Service Vehicle Selector.
+
+AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icon of the tab were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
+	</ChangeLog>
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "twitter", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme", "bluesky"-->
+	<ExternalLink Type="github" Url="https://github.com/CityGecko/CS2-ServiceVehicleSelector" />
+</Publish>

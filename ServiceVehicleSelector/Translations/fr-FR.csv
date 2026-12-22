@@ -1,0 +1,84 @@
+"TAB","Choix des véhicules"
+"SELECT","Sélectionner les véhicules"
+"AUTOMATIC","Le jeu choisit"
+"HINT","Cochez un ou plusieurs véhicules pour ce bâtiment.
+Si rien n'est coché, le jeu choisit comme d'habitude.
+
+Les véhicules garés changent tout de suite, ceux sur la route à leur retour.
+Si aucun véhicule coché ne peut faire une mission, le jeu envoie l'un des siens."
+"AVO_OPEN","Afficher dans AVO"
+"AVO_HINT","Ouvre Advanced Vehicle Options avec le premier véhicule coché."
+"KIND_PoliceCar","Véhicules de police"
+"KIND_PoliceHelicopter","Hélicoptères de police"
+"KIND_FireEngine","Camions de pompiers"
+"KIND_FireHelicopter","Hélicoptères anti-incendie"
+"KIND_Ambulance","Ambulances"
+"KIND_MedicalHelicopter","Hélicoptères médicaux"
+"KIND_Hearse","Corbillards"
+"KIND_GarbageTruck","Camions-poubelles"
+"KIND_PostVan","Fourgonnettes de la poste"
+"KIND_Maintenance","Véhicules d'entretien"
+"KIND_PrisonVan","Fourgons de prison"
+"KIND_EvacuationBus","Bus d'évacuation"
+"KIND_Taxi","Taxis"
+"TRANSFER","Choix des véhicules"
+"COPY","Copier"
+"COPY_HINT","Copie les véhicules cochés de ce bâtiment."
+"PASTE","Coller"
+"PASTE_HINT","Utilise ici les véhicules copiés, s'ils conviennent à ce bâtiment."
+"SAME_CITY","Mêmes bâtiments dans la ville"
+"SAME_DISTRICT","Mêmes bâtiments dans le quartier"
+"APPLY","Appliquer à {0}"
+"APPLY_DONE","Tous identiques"
+"APPLY_HINT","Remplace le choix de tous les autres bâtiments exactement de ce type."
+"OPTIONS_TAB","Général"
+"OPTIONS_LOG","Journal détaillé"
+"OPTIONS_LOG_DESC","Coché : écrit chaque changement de choix et les véhicules échangés dans ServiceVehicleSelector.log, dans le dossier Logs du jeu. Utile seulement pour chercher une erreur.
+Décoché : seules les erreurs sont enregistrées."
+"KIND_DeliveryTruck","Véhicules de livraison"
+"HINT_TRUCK","Affiche seulement les camions qui peuvent transporter des marchandises de ce bâtiment.
+Un tracteur représente tout le semi-remorque, la remorque dépend de la marchandise.
+
+Si le chargement ne tient dans aucun camion coché, le jeu envoie le sien.
+Les camions sur la route ne sont pas changés.
+
+Pour des livraisons plus petites, utilisez le mod No Big Truck evo : il les divise là où ses règles s'appliquent."
+"SAME_TYPE","Même type"
+"IN_CITY","Dans la ville"
+"IN_DISTRICT","Dans le quartier"
+"MISFIT","Le jeu a envoyé ses propres camions"
+"TOO_BIG","Le chargement était trop gros ({LOAD}), les camions cochés prennent {ROOM} au maximum."
+"WRONG_GOODS","Les camions cochés ne peuvent pas transporter cette marchandise."
+"MISFIT_HINT","Cochez aussi un camion adapté pour choisir également pour ces livraisons."
+"OPTIONS_VERSION","Version du mod"
+"OPTIONS_VERSION_DESC","Merci de l'indiquer quand vous signalez un problème."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Ouvre la page du projet dans le navigateur : code source et signalement d'erreurs."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Ouvre la page de ce mod sur Paradox Mods dans le navigateur."
+"OPTIONS_CITY","Cette ville"
+"OPTIONS_CLEAR","Effacer tous les choix"
+"OPTIONS_CLEAR_DESC","Supprime le choix des véhicules de tous les bâtiments de la ville chargée. Le jeu choisit alors comme d'habitude."
+"OPTIONS_CLEAR_CONFIRM","Effacer le choix des véhicules de tous les bâtiments de cette ville ?"
+"OPTIONS_SUPPORT","Assistance"
+"OPTIONS_OPEN_LOG","Ouvrir le journal du mod"
+"OPTIONS_OPEN_LOG_DESC","Ouvre ServiceVehicleSelector.log. Merci de joindre ce fichier quand vous signalez un problème."
+"OPTIONS_OPEN_GAME_LOG","Ouvrir le journal du jeu"
+"OPTIONS_OPEN_GAME_LOG_DESC","Ouvre Player.log, le journal du jeu lui-même."
+"HELP","Mode d'emploi"
+"HELP_1","1. Cliquez dans la ville sur un bâtiment de service ou une entreprise, par exemple un commissariat, un magasin ou une usine. Les bâtiments résidentiels n'ont pas de choix de véhicules."
+"HELP_2","2. Dans le panneau d'information du bâtiment, cliquez sur l'onglet avec la voiture."
+"HELP_3","3. Ouvrez la liste et cochez un ou plusieurs véhicules. Si rien n'est coché, le jeu choisit comme d'habitude."
+"HELP_4","4. Les véhicules garés changent tout de suite, ceux sur la route à leur retour. Les véhicules de livraison changent à la prochaine livraison."
+"HELP_5","5. Sous la liste, vous pouvez copier le choix vers un autre bâtiment ou l'appliquer à tous les bâtiments du même type dans la ville ou le quartier. Le choix est enregistré avec la ville."
+"CONFLICT_TITLE","Avertissement de compatibilité"
+"CONFLICT_NOTIFICATION","Conflit avec Vehicle Controller détecté"
+"CONFLICT_SVS","Vehicle Controller est actif. Il peut aussi choisir les véhicules des bâtiments de service.
+
+Si les deux mods ont un choix pour le même bâtiment, ils échangent sans cesse ses véhicules. Le jeu continue de fonctionner, mais les choix entrent en conflit.
+
+N'utilisez qu'une seule option : Vehicle Controller ou Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (véhicules des bâtiments de service) forme avec Advanced Vehicle Options evo (réglages des véhicules) une alternative à Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller est actif. Son choix de véhicules pour les bâtiments de service entre en conflit avec SVS evo.
+N'utilisez que l'un des deux."

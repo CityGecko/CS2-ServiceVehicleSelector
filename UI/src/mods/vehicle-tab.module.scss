@@ -1,0 +1,67 @@
+.button {
+    padding: 4rem 10rem;
+    border-radius: 4rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: var(--fontSizeS);
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.disabled {
+    opacity: 0.4;
+
+    &:hover {
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+}
+
+.buttons {
+    display: flex;
+    flex-direction: row;
+
+    > * + * {
+        margin-left: 6rem;
+    }
+}
+
+.note {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 6rem 10rem;
+    font-size: var(--fontSizeS);
+}
+
+.noteIcon {
+    width: 24rem;
+    height: 24rem;
+    margin-right: 8rem;
+    flex-shrink: 0;
+}
+
+.noteText {
+    flex: 1;
+}
+
+.noteTitle {
+    font-size: var(--fontSizeM);
+}
+
+.noteLine {
+    margin-top: 4rem;
+    opacity: 0.85;
+}
+
+/* Same size as the game's tab icons. */
+.tabIcon,
+.tabIconInactive {
+    width: calc(30rem * var(--fontScale));
+    height: calc(30rem * var(--fontScale));
+}
+
+.tabIconInactive {
+    opacity: 0.8;
+}

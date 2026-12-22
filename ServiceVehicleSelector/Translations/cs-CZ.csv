@@ -1,0 +1,84 @@
+"TAB","Výběr vozidel"
+"SELECT","Vybrat vozidla"
+"AUTOMATIC","Vybírá hra"
+"HINT","Zaškrtněte jedno nebo více vozidel pro tuto budovu.
+Když není nic zaškrtnuto, vybírá hra jako obvykle.
+
+Zaparkovaná vozidla se změní hned, vozidla na cestě po návratu.
+Pokud žádné zaškrtnuté vozidlo nemůže úkol splnit, pošle hra vlastní."
+"AVO_OPEN","Zobrazit v AVO"
+"AVO_HINT","Otevře Advanced Vehicle Options s prvním zaškrtnutým vozidlem."
+"KIND_PoliceCar","Policejní auta"
+"KIND_PoliceHelicopter","Policejní vrtulníky"
+"KIND_FireEngine","Hasičská auta"
+"KIND_FireHelicopter","Hasičské vrtulníky"
+"KIND_Ambulance","Sanitky"
+"KIND_MedicalHelicopter","Záchranářské vrtulníky"
+"KIND_Hearse","Pohřební vozy"
+"KIND_GarbageTruck","Popelářské vozy"
+"KIND_PostVan","Poštovní dodávky"
+"KIND_Maintenance","Vozidla údržby"
+"KIND_PrisonVan","Vězeňské dodávky"
+"KIND_EvacuationBus","Evakuační autobusy"
+"KIND_Taxi","Taxi"
+"TRANSFER","Výběr vozidel"
+"COPY","Kopírovat"
+"COPY_HINT","Zkopíruje zaškrtnutá vozidla této budovy."
+"PASTE","Vložit"
+"PASTE_HINT","Použije zde zkopírovaná vozidla, pokud se k této budově hodí."
+"SAME_CITY","Stejné budovy ve městě"
+"SAME_DISTRICT","Stejné budovy ve čtvrti"
+"APPLY","Použít na {0}"
+"APPLY_DONE","Všechny stejné"
+"APPLY_HINT","Nahradí výběr všech ostatních budov přesně tohoto typu."
+"OPTIONS_TAB","Obecné"
+"OPTIONS_LOG","Podrobný protokol"
+"OPTIONS_LOG_DESC","Zaškrtnuto: zapisuje každou změnu výběru a vyměněná vozidla do souboru ServiceVehicleSelector.log ve složce Logs hry. Je potřeba jen při hledání chyb.
+Nezaškrtnuto: zapisují se jen chyby."
+"KIND_DeliveryTruck","Zásobovací vozidla"
+"HINT_TRUCK","Zobrazuje jen nákladní auta, která mohou vozit zboží této budovy.
+Tahač zastupuje celou soupravu, návěs se řídí zbožím.
+
+Když se náklad nevejde do žádného zaškrtnutého auta, pošle hra vlastní.
+Auta na cestě se nemění.
+
+Pro menší dodávky je tu mod No Big Truck evo: rozdělí je tam, kde platí jeho pravidla."
+"SAME_TYPE","Stejný typ"
+"IN_CITY","Ve městě"
+"IN_DISTRICT","Ve čtvrti"
+"MISFIT","Hra poslala vlastní nákladní auta"
+"TOO_BIG","Náklad byl příliš velký ({LOAD}), zaškrtnutá auta uvezou nejvýše {ROOM}."
+"WRONG_GOODS","Zaškrtnutá auta nesmějí toto zboží vozit."
+"MISFIT_HINT","Zaškrtněte i vhodné nákladní auto, chcete-li vybírat také pro tyto dodávky."
+"OPTIONS_VERSION","Verze modu"
+"OPTIONS_VERSION_DESC","Uveďte ji, když hlásíte problém."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Otevře stránku projektu v prohlížeči: zdrojový kód a hlášení chyb."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Otevře stránku tohoto modu na Paradox Mods v prohlížeči."
+"OPTIONS_CITY","Toto město"
+"OPTIONS_CLEAR","Smazat všechny výběry"
+"OPTIONS_CLEAR_DESC","Odstraní výběr vozidel všech budov v načteném městě. Hra pak vybírá jako obvykle."
+"OPTIONS_CLEAR_CONFIRM","Smazat výběr vozidel všech budov v tomto městě?"
+"OPTIONS_SUPPORT","Podpora"
+"OPTIONS_OPEN_LOG","Otevřít protokol modu"
+"OPTIONS_OPEN_LOG_DESC","Otevře ServiceVehicleSelector.log. Když hlásíte problém, přiložte prosím tento soubor."
+"OPTIONS_OPEN_GAME_LOG","Otevřít protokol hry"
+"OPTIONS_OPEN_GAME_LOG_DESC","Otevře Player.log, protokol samotné hry."
+"HELP","Jak se to používá"
+"HELP_1","1. Klikněte ve městě na budovu služeb nebo firmu, například na policejní stanici, obchod nebo továrnu. Obytné budovy výběr vozidel nemají."
+"HELP_2","2. V informačním panelu budovy klikněte na kartu s autem."
+"HELP_3","3. Otevřete seznam a zaškrtněte jedno nebo více vozidel. Když není nic zaškrtnuto, vybírá hra jako obvykle."
+"HELP_4","4. Zaparkovaná vozidla se změní hned, vozidla na cestě po návratu. Zásobovací vozidla se změní při příští dodávce."
+"HELP_5","5. Pod seznamem můžete výběr zkopírovat do jiné budovy nebo použít na všechny budovy stejného typu ve městě nebo ve čtvrti. Výběr se ukládá s městem."
+"CONFLICT_TITLE","Upozornění na kompatibilitu"
+"CONFLICT_NOTIFICATION","Zjištěn konflikt s Vehicle Controller"
+"CONFLICT_SVS","Vehicle Controller je aktivní. Umí také vybírat vozidla budov služeb.
+
+Pokud mají oba módy výběr pro stejnou budovu, neustále jí vyměňují vozidla. Hra běží dál, ale výběry se navzájem střetávají.
+
+Používejte jen jedno řešení: Vehicle Controller, nebo Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (vozidla budov služeb) je spolu s Advanced Vehicle Options evo (nastavení vozidel) alternativou k Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller je aktivní. Jeho výběr vozidel pro budovy služeb se střetává s SVS evo.
+Používejte jen jeden z nich."

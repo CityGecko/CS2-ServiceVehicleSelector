@@ -1,0 +1,84 @@
+"TAB","車両の選択"
+"SELECT","車両を選択"
+"AUTOMATIC","ゲームが選択"
+"HINT","この建物で使う車両に1つ以上チェックを入れてください。
+チェックがない場合は、通常どおりゲームが選びます。
+
+駐車中の車両はすぐに、走行中の車両は戻ってから入れ替わります。
+チェックした車両では対応できない仕事には、ゲームが独自の車両を送ります。"
+"AVO_OPEN","AVOで表示"
+"AVO_HINT","チェックした最初の車両でAdvanced Vehicle Optionsを開きます。"
+"KIND_PoliceCar","警察車"
+"KIND_PoliceHelicopter","警察ヘリコプター"
+"KIND_FireEngine","消防車"
+"KIND_FireHelicopter","消防ヘリコプター"
+"KIND_Ambulance","救急車"
+"KIND_MedicalHelicopter","救急ヘリコプター"
+"KIND_Hearse","霊柩車"
+"KIND_GarbageTruck","ゴミ収集車"
+"KIND_PostVan","郵便車"
+"KIND_Maintenance","整備車両"
+"KIND_PrisonVan","囚人護送車"
+"KIND_EvacuationBus","避難バス"
+"KIND_Taxi","タクシー"
+"TRANSFER","車両の選択"
+"COPY","コピー"
+"COPY_HINT","この建物でチェックした車両をコピーします。"
+"PASTE","ペースト"
+"PASTE_HINT","コピーした車両のうち、この建物に合うものをここで使います。"
+"SAME_CITY","都市内の同じ建物"
+"SAME_DISTRICT","特区内の同じ建物"
+"APPLY","{0}件に適用"
+"APPLY_DONE","すべて同じ"
+"APPLY_HINT","まったく同じ種類の他の建物すべての選択を置き換えます。"
+"OPTIONS_TAB","一般"
+"OPTIONS_LOG","詳細ログ"
+"OPTIONS_LOG_DESC","オン：選択の変更と入れ替えた車両をすべて、ゲームのLogsフォルダーにあるServiceVehicleSelector.logに書き込みます。不具合を調べるときだけ必要です。
+オフ：エラーのみ記録されます。"
+"KIND_DeliveryTruck","配送車両"
+"HINT_TRUCK","この建物の商品を運べるトラックだけを表示します。
+トラクターヘッドはセミトレーラー全体を表し、トレーラーは商品によって決まります。
+
+チェックしたどのトラックにも荷物が収まらない場合は、ゲームが独自のトラックを送ります。
+走行中のトラックは入れ替わりません。
+
+配送を小さくしたい場合はMOD「No Big Truck evo」をご利用ください。ルールが適用される場所で配送を分割します。"
+"SAME_TYPE","同じ種類"
+"IN_CITY","都市内"
+"IN_DISTRICT","特区内"
+"MISFIT","ゲームが独自のトラックを送りました"
+"TOO_BIG","荷物が大きすぎました（{LOAD}）。チェックしたトラックの積載量は最大{ROOM}です。"
+"WRONG_GOODS","チェックしたトラックはこの商品を運べません。"
+"MISFIT_HINT","これらの配送でも車両を選ぶには、適したトラックにもチェックを入れてください。"
+"OPTIONS_VERSION","MODのバージョン"
+"OPTIONS_VERSION_DESC","問題を報告するときにお知らせください。"
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","プロジェクトのページをブラウザーで開きます：ソースコードと不具合の報告。"
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","この Mod の Paradox Mods ページをブラウザーで開きます。"
+"OPTIONS_CITY","この都市"
+"OPTIONS_CLEAR","すべての選択を消去"
+"OPTIONS_CLEAR_DESC","読み込んだ都市にあるすべての建物の車両選択を削除します。その後は通常どおりゲームが選びます。"
+"OPTIONS_CLEAR_CONFIRM","この都市にあるすべての建物の車両選択を消去しますか？"
+"OPTIONS_SUPPORT","サポート"
+"OPTIONS_OPEN_LOG","MODのログを開く"
+"OPTIONS_OPEN_LOG_DESC","ServiceVehicleSelector.logを開きます。問題を報告するときはこのファイルを添付してください。"
+"OPTIONS_OPEN_GAME_LOG","ゲームのログを開く"
+"OPTIONS_OPEN_GAME_LOG_DESC","ゲーム本体のログであるPlayer.logを開きます。"
+"HELP","使い方"
+"HELP_1","1. 都市で公共サービスの建物または企業をクリックします。例えば警察署、店舗、工場などです。住宅には車両の選択がありません。"
+"HELP_2","2. 建物の情報パネルで、車のアイコンのタブをクリックします。"
+"HELP_3","3. リストを開き、1つ以上の車両にチェックを入れます。チェックがない場合は、通常どおりゲームが選びます。"
+"HELP_4","4. 駐車中の車両はすぐに、走行中の車両は戻ってから入れ替わります。配送車両は次の配送から変わります。"
+"HELP_5","5. リストの下で、選択を別の建物にコピーしたり、都市内または特区内の同じ種類の建物すべてに適用したりできます。選択は都市と一緒に保存されます。"
+"CONFLICT_TITLE","互換性の警告"
+"CONFLICT_NOTIFICATION","Vehicle Controller との競合を検出しました"
+"CONFLICT_SVS","Vehicle Controller が有効です。公共サービスの建物の車両も選べます。
+
+両方の MOD が同じ建物に選択を持っていると、その建物の車両を何度も入れ替えます。ゲームは動き続けますが、選択が競合します。
+
+どちらか一方だけを使ってください：Vehicle Controller または Service Vehicle Selector evo。
+
+Service Vehicle Selector evo（公共サービスの建物の車両）は Advanced Vehicle Options evo（車両の設定）と合わせると、Vehicle Controller の代わりになります。"
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller が有効です。公共サービスの建物の車両選択が SVS evo と競合します。
+どちらか一方だけを使ってください。"

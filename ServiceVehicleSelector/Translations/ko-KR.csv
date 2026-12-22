@@ -1,0 +1,84 @@
+"TAB","차량 선택"
+"SELECT","차량 선택하기"
+"AUTOMATIC","게임이 선택"
+"HINT","이 건물에 사용할 차량을 하나 이상 체크하세요.
+체크한 차량이 없으면 평소처럼 게임이 선택합니다.
+
+주차된 차량은 바로 바뀌고, 운행 중인 차량은 돌아온 뒤에 바뀝니다.
+체크한 차량으로 할 수 없는 일에는 게임이 자체 차량을 보냅니다."
+"AVO_OPEN","AVO에서 보기"
+"AVO_HINT","체크한 첫 번째 차량으로 Advanced Vehicle Options를 엽니다."
+"KIND_PoliceCar","경찰차"
+"KIND_PoliceHelicopter","경찰 헬리콥터"
+"KIND_FireEngine","소방차"
+"KIND_FireHelicopter","소방 헬리콥터"
+"KIND_Ambulance","구급차"
+"KIND_MedicalHelicopter","의료 헬리콥터"
+"KIND_Hearse","영구차"
+"KIND_GarbageTruck","쓰레기 수거 트럭"
+"KIND_PostVan","우편차"
+"KIND_Maintenance","정비 차량"
+"KIND_PrisonVan","죄수 호송차"
+"KIND_EvacuationBus","대피 버스"
+"KIND_Taxi","택시"
+"TRANSFER","차량 선택"
+"COPY","복사"
+"COPY_HINT","이 건물에서 체크한 차량을 복사합니다."
+"PASTE","붙여넣기"
+"PASTE_HINT","복사한 차량 중 이 건물에 맞는 차량을 여기에 사용합니다."
+"SAME_CITY","도시의 같은 건물"
+"SAME_DISTRICT","지구의 같은 건물"
+"APPLY","{0}곳에 적용"
+"APPLY_DONE","모두 같음"
+"APPLY_HINT","정확히 같은 종류인 다른 모든 건물의 선택을 바꿉니다."
+"OPTIONS_TAB","일반"
+"OPTIONS_LOG","자세한 로그"
+"OPTIONS_LOG_DESC","선택: 선택이 바뀔 때마다 그 내용과 교체된 차량을 게임의 Logs 폴더에 있는 ServiceVehicleSelector.log에 기록합니다. 문제를 찾을 때만 필요합니다.
+선택 해제: 오류만 기록됩니다."
+"KIND_DeliveryTruck","배송 차량"
+"HINT_TRUCK","이 건물의 상품을 운반할 수 있는 트럭만 표시합니다.
+트랙터는 세미 트레일러 전체를 뜻하며, 트레일러는 상품에 따라 정해집니다.
+
+짐이 체크한 어느 트럭에도 들어가지 않으면 게임이 자체 트럭을 보냅니다.
+운행 중인 트럭은 바뀌지 않습니다.
+
+더 작은 배송을 원하면 No Big Truck evo 모드를 사용하세요. 규칙이 적용되는 곳에서 배송을 나눕니다."
+"SAME_TYPE","같은 종류"
+"IN_CITY","도시 안"
+"IN_DISTRICT","지구 안"
+"MISFIT","게임이 자체 트럭을 보냈습니다"
+"TOO_BIG","짐이 너무 많았습니다({LOAD}). 체크한 트럭에는 최대 {ROOM}까지 실을 수 있습니다."
+"WRONG_GOODS","체크한 트럭은 이 상품을 운반할 수 없습니다."
+"MISFIT_HINT","이런 배송에도 차량을 선택하려면 알맞은 트럭도 체크하세요."
+"OPTIONS_VERSION","모드 버전"
+"OPTIONS_VERSION_DESC","문제를 신고할 때 함께 알려 주세요."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","브라우저에서 프로젝트 페이지를 엽니다: 소스 코드와 오류 신고."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","브라우저에서 이 모드의 Paradox Mods 페이지를 엽니다."
+"OPTIONS_CITY","이 도시"
+"OPTIONS_CLEAR","모든 선택 지우기"
+"OPTIONS_CLEAR_DESC","불러온 도시에 있는 모든 건물의 차량 선택을 없앱니다. 그다음에는 평소처럼 게임이 선택합니다."
+"OPTIONS_CLEAR_CONFIRM","이 도시에 있는 모든 건물의 차량 선택을 지울까요?"
+"OPTIONS_SUPPORT","지원"
+"OPTIONS_OPEN_LOG","모드 로그 열기"
+"OPTIONS_OPEN_LOG_DESC","ServiceVehicleSelector.log를 엽니다. 문제를 신고할 때 이 파일을 첨부해 주세요."
+"OPTIONS_OPEN_GAME_LOG","게임 로그 열기"
+"OPTIONS_OPEN_GAME_LOG_DESC","게임 자체의 로그인 Player.log를 엽니다."
+"HELP","사용 방법"
+"HELP_1","1. 도시에서 서비스 건물이나 회사를 클릭하세요. 예를 들면 경찰서, 상점, 공장입니다. 주거 건물에는 차량 선택이 없습니다."
+"HELP_2","2. 건물의 정보 패널에서 자동차 그림이 있는 탭을 클릭하세요."
+"HELP_3","3. 목록을 열고 차량을 하나 이상 체크하세요. 체크한 차량이 없으면 평소처럼 게임이 선택합니다."
+"HELP_4","4. 주차된 차량은 바로 바뀌고, 운행 중인 차량은 돌아온 뒤에 바뀝니다. 배송 차량은 다음 배송부터 바뀝니다."
+"HELP_5","5. 목록 아래에서 선택을 다른 건물에 복사하거나, 도시나 지구에 있는 같은 종류의 모든 건물에 적용할 수 있습니다. 선택은 도시와 함께 저장됩니다."
+"CONFLICT_TITLE","호환성 경고"
+"CONFLICT_NOTIFICATION","Vehicle Controller와(과) 충돌이 감지되었습니다"
+"CONFLICT_SVS","Vehicle Controller가 활성화되어 있습니다. 공공 서비스 건물의 차량도 선택할 수 있습니다.
+
+두 모드가 같은 건물에 선택을 가지고 있으면 그 건물의 차량을 계속 바꿉니다. 게임은 계속 실행되지만 선택이 충돌합니다.
+
+하나만 사용하세요: Vehicle Controller 또는 Service Vehicle Selector evo.
+
+Service Vehicle Selector evo(공공 서비스 건물의 차량)는 Advanced Vehicle Options evo(차량 설정)와 함께 Vehicle Controller의 대안이 됩니다."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller가 활성화되어 있습니다. 공공 서비스 건물의 차량 선택이 SVS evo와 충돌합니다.
+하나만 사용하세요."

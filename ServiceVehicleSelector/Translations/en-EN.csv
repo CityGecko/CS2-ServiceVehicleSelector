@@ -1,0 +1,84 @@
+"TAB","Vehicle selection","Tooltip of the tab in the info panel of a service building."
+"SELECT","Select vehicles","Label of the dropdown with checkboxes. Same style as the vehicle choice of transport lines in the game."
+"AUTOMATIC","The game chooses","Shown when no vehicle is ticked: the game picks vehicles at random as usual."
+"HINT","Tick one or more vehicles for this building.
+Nothing ticked: the game chooses as usual.
+
+Parked vehicles change right away, vehicles on the road when they are back.
+If no ticked vehicle can do a job, the game sends one of its own.","Tooltip of the vehicle choice."
+"AVO_OPEN","Show in AVO","Button, only shown if the mod Advanced Vehicle Options evo is active."
+"AVO_HINT","Opens Advanced Vehicle Options with the first ticked vehicle.","Tooltip of the button."
+"KIND_PoliceCar","Police cars","Heading of the vehicle list of a police station."
+"KIND_PoliceHelicopter","Police helicopters",""
+"KIND_FireEngine","Fire engines",""
+"KIND_FireHelicopter","Firefighting helicopters",""
+"KIND_Ambulance","Ambulances",""
+"KIND_MedicalHelicopter","Medical helicopters",""
+"KIND_Hearse","Hearses",""
+"KIND_GarbageTruck","Garbage trucks",""
+"KIND_PostVan","Post vans",""
+"KIND_Maintenance","Maintenance vehicles","Road maintenance and park maintenance depots."
+"KIND_PrisonVan","Prison vans",""
+"KIND_EvacuationBus","Evacuation buses","Emergency shelters."
+"KIND_Taxi","Taxis",""
+"TRANSFER","Vehicle choice","Heading of the buttons that hand the choice of this building on to others."
+"COPY","Copy","Button."
+"COPY_HINT","Copies the ticked vehicles of this building.","Tooltip."
+"PASTE","Paste","Button."
+"PASTE_HINT","Uses the copied vehicles here, as far as they suit this building.","Tooltip."
+"SAME_CITY","Same buildings in the city","Label next to the button APPLY."
+"SAME_DISTRICT","Same buildings in the district","Label next to the button APPLY."
+"APPLY","Apply to {0}","Button. {0} = number of other buildings that will change."
+"APPLY_DONE","All alike","Shown on the disabled button when all these buildings have the same choice already."
+"APPLY_HINT","Replaces the choice of all other buildings of exactly this type.","Tooltip."
+"OPTIONS_TAB","General","Name of the first tab on the options page."
+"OPTIONS_LOG","Detailed log","Checkbox on the options page."
+"OPTIONS_LOG_DESC","Ticked: writes every change of a choice and the exchanged vehicles to ServiceVehicleSelector.log in the Logs folder of the game. Only needed for troubleshooting.
+Not ticked: only errors are logged.","Description of the checkbox."
+"KIND_DeliveryTruck","Delivery trucks","Heading. Trucks of shops, factories, warehouses, cargo stations, garbage and post facilities."
+"HINT_TRUCK","Shows only trucks that can carry goods of this building.
+A tractor unit stands for the whole semi-trailer, the trailer follows from the goods.
+
+If the load does not fit in a ticked truck, the game sends its own.
+Trucks on the road are not changed.
+
+For smaller deliveries use the mod No Big Truck evo: it splits them where its rules apply.","Tooltip of the delivery truck list."
+"SAME_TYPE","Same type","Label; next to it stands the type of the company from the texts of the game, e.g. Industrial, Textiles. The rows IN_CITY and IN_DISTRICT follow."
+"IN_CITY","In the city","Label next to the button APPLY, follows SAME_TYPE."
+"IN_DISTRICT","In the district","Label next to the button APPLY, follows SAME_TYPE."
+"MISFIT","The game sent its own trucks","Heading of a note in the delivery truck list."
+"TOO_BIG","The load was too big ({LOAD}), the ticked trucks take {ROOM} at most.","Follows the name of the goods and a colon. {LOAD} and {ROOM} are weights with unit."
+"WRONG_GOODS","The ticked trucks may not carry these goods.","Follows the name of the goods and a colon."
+"MISFIT_HINT","Also tick a suitable truck to choose for these deliveries too.",""
+"OPTIONS_VERSION","Mod version","Label on the options page, the number stands next to it."
+"OPTIONS_VERSION_DESC","Please mention it when you report a problem.",""
+"OPTIONS_GITHUB","GitHub","Options page, button. Name of the website, do not translate."
+"OPTIONS_GITHUB_DESC","Opens the project page in the browser: source code and bug reports.","Options page."
+"OPTIONS_PARADOX_MODS","Paradox Mods","Options page, button. Name of the website, do not translate."
+"OPTIONS_PARADOX_MODS_DESC","Opens the page of this mod on Paradox Mods in the browser.","Options page."
+"OPTIONS_CITY","This city","Heading on the options page."
+"OPTIONS_CLEAR","Clear all choices","Button."
+"OPTIONS_CLEAR_DESC","Removes the vehicle choice of all buildings in the loaded city. The game then chooses as usual.","Description of the button."
+"OPTIONS_CLEAR_CONFIRM","Clear the vehicle choice of all buildings in this city?","Confirmation question of the button."
+"OPTIONS_SUPPORT","Support","Name of the last tab on the options page, with help for bug reports (log files)."
+"OPTIONS_OPEN_LOG","Open mod log","Button."
+"OPTIONS_OPEN_LOG_DESC","Opens ServiceVehicleSelector.log. Please attach this file when you report a problem.","Description of the button."
+"OPTIONS_OPEN_GAME_LOG","Open game log","Button."
+"OPTIONS_OPEN_GAME_LOG_DESC","Opens Player.log, the log of the game itself.","Description of the button."
+"HELP","How it works","Name of the tab with the help on the options page."
+"HELP_1","1. Click a service building or a company in the city, for example a police station, a shop or a factory. Residential buildings have no vehicle choice.","Help, one paragraph per text."
+"HELP_2","2. In the info panel of the building, click the tab with the car.",""
+"HELP_3","3. Open the list and tick one or more vehicles. If nothing is ticked, the game chooses as usual.",""
+"HELP_4","4. Parked vehicles change right away, vehicles on the road when they are back. Delivery trucks change with the next delivery.",""
+"HELP_5","5. Below the list you can copy the choice to another building, or apply it to all buildings of the same type in the city or the district. The choice is saved with the city.",""
+"CONFLICT_TITLE","Compatibility warning","Title of the message box when the mod Vehicle Controller is active."
+"CONFLICT_NOTIFICATION","Vehicle Controller conflict detected","Line in the game's notification list when the mod Vehicle Controller is active. A click opens the message box. Keep it short. Do not translate mod names."
+"CONFLICT_SVS","Vehicle Controller is active. It can also choose the vehicles of service buildings.
+
+If both mods have a choice for the same building, they keep swapping its vehicles. The game keeps running, but the choices conflict.
+
+Please use only one: Vehicle Controller or Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (vehicles of service buildings) together with Advanced Vehicle Options evo (vehicle settings) is an alternative to Vehicle Controller.","Message box when the mod Vehicle Controller is active. A line starting with a dot is a list item; a blank line starts a new paragraph. Do not translate mod names."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller is active. Its vehicle choice for service buildings competes with SVS evo.
+Please use only one of them.","Message box and options page when the mod Vehicle Controller is active. Each line is a paragraph. Do not translate mod names."

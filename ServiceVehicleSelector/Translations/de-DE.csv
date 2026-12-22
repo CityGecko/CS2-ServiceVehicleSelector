@@ -1,0 +1,84 @@
+"TAB","Fahrzeugauswahl"
+"SELECT","Fahrzeuge auswählen"
+"AUTOMATIC","Das Spiel wählt"
+"HINT","Hake ein oder mehrere Fahrzeuge für dieses Gebäude an.
+Ist nichts angehakt, wählt das Spiel wie gewohnt.
+
+Geparkte Fahrzeuge wechseln sofort, Fahrzeuge unterwegs nach ihrer Rückkehr.
+Kann kein angehaktes Fahrzeug einen Auftrag erledigen, schickt das Spiel ein eigenes."
+"AVO_OPEN","In AVO anzeigen"
+"AVO_HINT","Öffnet Advanced Vehicle Options mit dem ersten angehakten Fahrzeug."
+"KIND_PoliceCar","Streifenwagen"
+"KIND_PoliceHelicopter","Polizeihubschrauber"
+"KIND_FireEngine","Feuerwehrfahrzeuge"
+"KIND_FireHelicopter","Löschhubschrauber"
+"KIND_Ambulance","Krankenwagen"
+"KIND_MedicalHelicopter","Rettungshubschrauber"
+"KIND_Hearse","Leichenwagen"
+"KIND_GarbageTruck","Müllfahrzeuge"
+"KIND_PostVan","Postautos"
+"KIND_Maintenance","Wartungsfahrzeuge"
+"KIND_PrisonVan","Gefangenentransporter"
+"KIND_EvacuationBus","Evakuierungsbusse"
+"KIND_Taxi","Taxis"
+"TRANSFER","Fahrzeugauswahl"
+"COPY","Kopieren"
+"COPY_HINT","Kopiert die angehakten Fahrzeuge dieses Gebäudes."
+"PASTE","Einfügen"
+"PASTE_HINT","Übernimmt die kopierten Fahrzeuge hier, soweit sie zu diesem Gebäude passen."
+"SAME_CITY","Gleiche Gebäude in der Stadt"
+"SAME_DISTRICT","Gleiche Gebäude im Bezirk"
+"APPLY","Auf {0} übertragen"
+"APPLY_DONE","Alle gleich"
+"APPLY_HINT","Ersetzt die Auswahl aller anderen Gebäude genau dieses Typs."
+"OPTIONS_TAB","Allgemein"
+"OPTIONS_LOG","Ausführliches Log"
+"OPTIONS_LOG_DESC","Angehakt: schreibt jede Änderung einer Auswahl und die getauschten Fahrzeuge in die Datei ServiceVehicleSelector.log im Logs-Ordner des Spiels. Nur für die Fehlersuche nötig.
+Nicht angehakt: nur Fehler werden protokolliert."
+"KIND_DeliveryTruck","Lieferfahrzeuge"
+"HINT_TRUCK","Zeigt nur Lkw, die Waren dieses Gebäudes laden können.
+Eine Zugmaschine steht für den ganzen Sattelzug, der Anhänger richtet sich nach der Ware.
+
+Passt die Ladung in keinen angehakten Lkw, schickt das Spiel einen eigenen.
+Lkw unterwegs werden nicht getauscht.
+
+Für kleinere Lieferungen gibt es den Mod No Big Truck evo: Er teilt sie auf, wo seine Regeln gelten."
+"SAME_TYPE","Gleiche Art"
+"IN_CITY","In der Stadt"
+"IN_DISTRICT","Im Bezirk"
+"MISFIT","Das Spiel hat eigene Lkw geschickt"
+"TOO_BIG","Die Ladung war zu groß ({LOAD}), die angehakten Lkw fassen höchstens {ROOM}."
+"WRONG_GOODS","Diese Ware dürfen die angehakten Lkw nicht laden."
+"MISFIT_HINT","Hake zusätzlich einen passenden Lkw an, wenn du auch für diese Lieferungen wählen willst."
+"OPTIONS_VERSION","Mod-Version"
+"OPTIONS_VERSION_DESC","Bitte angeben, wenn du ein Problem meldest."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Öffnet die Projektseite im Browser: Quellcode und Fehlermeldungen."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Öffnet die Seite dieser Mod auf Paradox Mods im Browser."
+"OPTIONS_CITY","Diese Stadt"
+"OPTIONS_CLEAR","Alle Auswahlen löschen"
+"OPTIONS_CLEAR_DESC","Entfernt die Fahrzeugauswahl aller Gebäude in der geladenen Stadt. Danach wählt das Spiel wieder wie gewohnt."
+"OPTIONS_CLEAR_CONFIRM","Fahrzeugauswahl aller Gebäude in dieser Stadt löschen?"
+"OPTIONS_SUPPORT","Support"
+"OPTIONS_OPEN_LOG","Mod-Log öffnen"
+"OPTIONS_OPEN_LOG_DESC","Öffnet ServiceVehicleSelector.log. Bitte häng diese Datei an, wenn du ein Problem meldest."
+"OPTIONS_OPEN_GAME_LOG","Spiel-Log öffnen"
+"OPTIONS_OPEN_GAME_LOG_DESC","Öffnet Player.log, das Log des Spiels selbst."
+"HELP","So funktioniert es"
+"HELP_1","1. Klicke in der Stadt auf ein Dienstgebäude oder einen Betrieb, zum Beispiel eine Polizeiwache, einen Laden oder eine Fabrik. Wohngebäude haben keine Fahrzeugauswahl."
+"HELP_2","2. Klicke im Infofenster des Gebäudes auf den Reiter mit dem Auto."
+"HELP_3","3. Öffne die Liste und hake ein oder mehrere Fahrzeuge an. Ist nichts angehakt, wählt das Spiel wie gewohnt."
+"HELP_4","4. Geparkte Fahrzeuge wechseln sofort, Fahrzeuge unterwegs nach ihrer Rückkehr. Lieferfahrzeuge wechseln mit der nächsten Lieferung."
+"HELP_5","5. Unter der Liste kannst du die Auswahl in ein anderes Gebäude kopieren oder auf alle gleichen Gebäude in der Stadt oder im Bezirk übertragen. Die Auswahl wird mit der Stadt gespeichert."
+"CONFLICT_TITLE","Kompatibilitätswarnung"
+"CONFLICT_NOTIFICATION","Konflikt mit Vehicle Controller erkannt"
+"CONFLICT_SVS","Vehicle Controller ist aktiv. Er kann ebenfalls die Fahrzeuge der Dienstgebäude auswählen.
+
+Haben beide Mods eine Auswahl für dasselbe Gebäude, tauschen sie seine Fahrzeuge immer wieder aus. Das Spiel läuft weiter, aber die Auswahlen kommen sich in die Quere.
+
+Bitte nutze nur eines davon: Vehicle Controller oder Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (Fahrzeuge der Dienstgebäude) ist zusammen mit Advanced Vehicle Options evo (Fahrzeugeinstellungen) eine Alternative zu Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller ist aktiv. Seine Fahrzeugauswahl für Dienstgebäude kommt SVS evo in die Quere.
+Bitte nutze nur einen davon."

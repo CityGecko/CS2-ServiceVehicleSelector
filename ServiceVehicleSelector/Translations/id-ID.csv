@@ -1,0 +1,84 @@
+"TAB","Pilihan kendaraan"
+"SELECT","Pilih kendaraan"
+"AUTOMATIC","Gim yang memilih"
+"HINT","Centang satu atau beberapa kendaraan untuk bangunan ini.
+Jika tidak ada yang dicentang, gim memilih seperti biasa.
+
+Kendaraan yang terparkir langsung berganti, kendaraan di jalan setelah kembali.
+Jika tidak ada kendaraan tercentang yang bisa melakukan suatu tugas, gim mengirim kendaraannya sendiri."
+"AVO_OPEN","Tampilkan di AVO"
+"AVO_HINT","Membuka Advanced Vehicle Options dengan kendaraan pertama yang dicentang."
+"KIND_PoliceCar","Mobil polisi"
+"KIND_PoliceHelicopter","Helikopter polisi"
+"KIND_FireEngine","Mobil pemadam kebakaran"
+"KIND_FireHelicopter","Helikopter pemadam kebakaran"
+"KIND_Ambulance","Ambulans"
+"KIND_MedicalHelicopter","Helikopter medis"
+"KIND_Hearse","Mobil jenazah"
+"KIND_GarbageTruck","Truk sampah"
+"KIND_PostVan","Mobil pos"
+"KIND_Maintenance","Kendaraan pemeliharaan"
+"KIND_PrisonVan","Mobil tahanan"
+"KIND_EvacuationBus","Bus evakuasi"
+"KIND_Taxi","Taksi"
+"TRANSFER","Pilihan kendaraan"
+"COPY","Salin"
+"COPY_HINT","Menyalin kendaraan yang dicentang pada bangunan ini."
+"PASTE","Tempel"
+"PASTE_HINT","Memakai kendaraan yang disalin di sini, sejauh cocok untuk bangunan ini."
+"SAME_CITY","Bangunan yang sama di kota"
+"SAME_DISTRICT","Bangunan yang sama di distrik"
+"APPLY","Terapkan ke {0}"
+"APPLY_DONE","Semua sama"
+"APPLY_HINT","Mengganti pilihan semua bangunan lain yang jenisnya persis sama."
+"OPTIONS_TAB","Umum"
+"OPTIONS_LOG","Log terperinci"
+"OPTIONS_LOG_DESC","Dicentang: menulis setiap perubahan pilihan dan kendaraan yang diganti ke ServiceVehicleSelector.log di folder Logs gim. Hanya diperlukan untuk mencari masalah.
+Tidak dicentang: hanya kesalahan yang dicatat."
+"KIND_DeliveryTruck","Kendaraan pengiriman"
+"HINT_TRUCK","Hanya menampilkan truk yang dapat mengangkut barang bangunan ini.
+Kepala truk mewakili seluruh truk gandeng, trailernya mengikuti jenis barang.
+
+Jika muatan tidak cukup di truk mana pun yang dicentang, gim mengirim truknya sendiri.
+Truk di jalan tidak diganti.
+
+Untuk pengiriman yang lebih kecil, gunakan mod No Big Truck evo: mod itu membaginya di tempat aturannya berlaku."
+"SAME_TYPE","Jenis yang sama"
+"IN_CITY","Di kota"
+"IN_DISTRICT","Di distrik"
+"MISFIT","Gim mengirim truknya sendiri"
+"TOO_BIG","Muatannya terlalu besar ({LOAD}), truk yang dicentang memuat paling banyak {ROOM}."
+"WRONG_GOODS","Truk yang dicentang tidak boleh mengangkut barang ini."
+"MISFIT_HINT","Centang juga truk yang sesuai jika ingin memilih untuk pengiriman ini juga."
+"OPTIONS_VERSION","Versi mod"
+"OPTIONS_VERSION_DESC","Harap sebutkan saat melaporkan masalah."
+"OPTIONS_GITHUB","GitHub"
+"OPTIONS_GITHUB_DESC","Membuka halaman proyek di browser: kode sumber dan laporan kesalahan."
+"OPTIONS_PARADOX_MODS","Paradox Mods"
+"OPTIONS_PARADOX_MODS_DESC","Membuka halaman mod ini di Paradox Mods di browser."
+"OPTIONS_CITY","Kota ini"
+"OPTIONS_CLEAR","Hapus semua pilihan"
+"OPTIONS_CLEAR_DESC","Menghapus pilihan kendaraan semua bangunan di kota yang dimuat. Setelah itu gim memilih seperti biasa."
+"OPTIONS_CLEAR_CONFIRM","Hapus pilihan kendaraan semua bangunan di kota ini?"
+"OPTIONS_SUPPORT","Dukungan"
+"OPTIONS_OPEN_LOG","Buka log mod"
+"OPTIONS_OPEN_LOG_DESC","Membuka ServiceVehicleSelector.log. Harap lampirkan berkas ini saat melaporkan masalah."
+"OPTIONS_OPEN_GAME_LOG","Buka log gim"
+"OPTIONS_OPEN_GAME_LOG_DESC","Membuka Player.log, log gim itu sendiri."
+"HELP","Cara menggunakan"
+"HELP_1","1. Klik bangunan layanan atau perusahaan di kota, misalnya kantor polisi, toko, atau pabrik. Bangunan hunian tidak memiliki pilihan kendaraan."
+"HELP_2","2. Di panel info bangunan, klik tab bergambar mobil."
+"HELP_3","3. Buka daftar dan centang satu atau beberapa kendaraan. Jika tidak ada yang dicentang, gim memilih seperti biasa."
+"HELP_4","4. Kendaraan yang terparkir langsung berganti, kendaraan di jalan setelah kembali. Kendaraan pengiriman berganti pada pengiriman berikutnya."
+"HELP_5","5. Di bawah daftar, Anda dapat menyalin pilihan ke bangunan lain atau menerapkannya ke semua bangunan sejenis di kota atau distrik. Pilihan disimpan bersama kota."
+"CONFLICT_TITLE","Peringatan kompatibilitas"
+"CONFLICT_NOTIFICATION","Konflik dengan Vehicle Controller terdeteksi"
+"CONFLICT_SVS","Vehicle Controller aktif. Mod ini juga bisa memilih kendaraan gedung layanan.
+
+Jika kedua mod punya pilihan untuk gedung yang sama, keduanya terus menukar kendaraannya. Game tetap berjalan, tetapi pilihannya saling bertentangan.
+
+Gunakan salah satu saja: Vehicle Controller atau Service Vehicle Selector evo.
+
+Service Vehicle Selector evo (kendaraan gedung layanan) bersama Advanced Vehicle Options evo (pengaturan kendaraan) menjadi alternatif Vehicle Controller."
+"OPTIONS_VEHICLE_CONTROLLER","Vehicle Controller aktif. Pilihan kendaraannya untuk gedung layanan bertabrakan dengan SVS evo.
+Gunakan salah satu saja."

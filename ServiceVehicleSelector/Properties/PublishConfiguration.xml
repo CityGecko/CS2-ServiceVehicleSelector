@@ -10,10 +10,7 @@
 	<LongDescription>
 Choose which vehicles a building sends out. European police cars in the old town, American ones downtown, only the big fire engine at the main station: tick what you like, building by building. It works like the vehicle choice of transport lines.
 
-In honour of BloodyPenguin
-
-This mod carries its name in honour of BloodyPenguin, veteran of Cities: Skylines modding and author of the original Service Vehicle Selector: https://github.com/bloodypenguin/Skylines-ServiceVehicleSelector
-Thank you for the idea and for years of great mods! This mod is written from scratch for Cities: Skylines II, contains no code of the original and is not made or endorsed by BloodyPenguin.
+This mod carries its name in honour of BloodyPenguin, veteran of Cities: Skylines modding and author of the original Service Vehicle Selector. Thank you for the idea and for years of great mods! This mod is written from scratch for Cities: Skylines II, contains no code of the original and is not made or endorsed by BloodyPenguin.
 
 How it works
 - Click a service building or a company and open the tab with the car in its info panel.
@@ -65,9 +62,8 @@ AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this
 	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-info-panel.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/02-mix-eu-na.jpg" />
-	<Screenshot Value="../Artwork/Screenshots/03-delivery-trucks-list.jpg" />
-	<Screenshot Value="../Artwork/Screenshots/04-delivery-trucks.jpg" />
-	<Screenshot Value="../Artwork/Screenshots/05-options.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/03-delivery-trucks.jpg" />
+	<Screenshot Value="../Artwork/Screenshots/04-options.jpg" />
 	<!--Tag, can be set multiple times-->
 	<Tag Value="Code Mod" />
 	<!--Version of the mod-->

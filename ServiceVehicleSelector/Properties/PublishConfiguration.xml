@@ -1,6 +1,6 @@
 ﻿<Publish>
 	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
-	<ModId Value="" />
+	<ModId Value="173479" />
 	<!--Name of the mod to display to players-->
 	<DisplayName Value="Service Vehicle Selector evo" />
 	<!--Short description of the mod-->
@@ -11,6 +11,7 @@
 Choose which vehicles a building sends out. European police cars in the old town, American ones downtown, only the big fire engine at the main station: tick what you like, building by building. It works like the vehicle choice of transport lines.
 
 In honour of BloodyPenguin
+
 This mod carries its name in honour of BloodyPenguin, veteran of Cities: Skylines modding and author of the original Service Vehicle Selector: https://github.com/bloodypenguin/Skylines-ServiceVehicleSelector
 Thank you for the idea and for years of great mods! This mod is written from scratch for Cities: Skylines II, contains no code of the original and is not made or endorsed by BloodyPenguin.
 
@@ -39,6 +40,7 @@ Delivery trucks
 Works well with
 - Advanced Vehicle Options evo: a button opens the ticked vehicle there. Vehicles switched off in AVO are not in the list.
 - No Big Truck evo: it splits big deliveries into smaller ones where its rules apply. A small truck never becomes a semi-trailer.
+
 Neither of them is required.
 
 FAQ
@@ -50,6 +52,7 @@ FAQ
 - How do I start over? Options, "Clear all choices".
 
 Languages
+
 23 languages. English and German are checked by the author, the others are machine translated. Corrections are welcome.
 
 Source code: GitHub, GNU General Public License v3 or later.
@@ -59,23 +62,18 @@ AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-info-panel.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/02-mix-eu-na.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/03-delivery-trucks-list.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/04-delivery-trucks.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/05-options.jpg" />
 	<!--Tag, can be set multiple times-->
-	<Tag Value="" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
+	<Tag Value="Code Mod" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
-	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
-	<RequiredDLC Value="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
 First release.

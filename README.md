@@ -6,6 +6,8 @@ The preview image and the icon of the tab were drawn with Microsoft Copilot and 
 
 Choose which vehicles a service building or company sends out.
 
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173479/Windows)
+
 ## In honour of BloodyPenguin
 This mod carries its name in honour of **BloodyPenguin**, a veteran of Cities: Skylines modding, and their
 [Service Vehicle Selector](https://github.com/bloodypenguin/Skylines-ServiceVehicleSelector) for the first game.
@@ -69,7 +71,7 @@ More can be added as a file in `Translations`, the English text is in `en-EN.csv
 The city loads without it and the game chooses all vehicles again.
 
 ## Status
-1.0.0, not released yet. See [CHANGELOG.md](CHANGELOG.md).
+1.0.0, see [CHANGELOG.md](CHANGELOG.md).
 
 ## Build
 Requires the Cities: Skylines II modding toolchain (installed from the game's options) and once `npm install` in `UI`.

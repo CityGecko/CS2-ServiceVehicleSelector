@@ -18,7 +18,7 @@ namespace ServiceVehicleSelector
         public const string GitHubUrl = "https://github.com/CityGecko/CS2-ServiceVehicleSelector";
 
         /// <summary>Number of the mod's page on Paradox Mods (also ModId in PublishConfiguration.xml). Empty until the first release.</summary>
-        public static readonly string ParadoxModsId = string.Empty;
+        public static readonly string ParadoxModsId = "173479";
 
         /// <summary>Like 1.0.0, set in the project file.</summary>
         public static string Version => typeof(Mod).Assembly.GetName().Version.ToString(3);

@@ -12,35 +12,41 @@ Choose which vehicles a building sends out. European police cars in the old town
 
 This mod carries its name in honour of BloodyPenguin, veteran of Cities: Skylines modding and author of the original Service Vehicle Selector. Thank you for the idea and for years of great mods! This mod is written from scratch for Cities: Skylines II, contains no code of the original and is not made or endorsed by BloodyPenguin.
 
-How it works
+## How it works
+
 - Click a service building or a company and open the tab with the car in its info panel.
 - Open the list and tick one or more vehicles. Nothing ticked: the game chooses as usual.
 - Parked vehicles change right away, vehicles on the road when they are back. Delivery trucks change with the next delivery.
 - Copy the choice to another building, or apply it to all buildings of the same type in the city or the district.
 - The choice is saved with the city.
 
-Which buildings
+## Which buildings
+
 - Services: police, fire and rescue, healthcare, deathcare, garbage, post, road and park maintenance, prisons, emergency shelters and taxi depots. Helicopters too.
 - Delivery trucks: shops, factories, warehouses, cargo stations, garbage and post facilities.
 - Not covered: residential buildings, machines that work on site, and buses, trams, trains, ships and planes. For lines the game has its own choice.
 
-Which vehicles
+## Which vehicles
+
 - Everything the game could use for this building, European and North American, and vehicles from mods.
 - The choice grows with every new vehicle in the game. For some services there are only a few so far.
 - Vehicles you have not unlocked yet are missing.
 
-Delivery trucks
+## Delivery trucks
+
 - The list shows only trucks that can carry goods of this building, and how much each one takes.
 - No goods get lost: if the load does not fit in a ticked truck, the game sends its own. The tab then tells you which goods and why.
 - A tractor unit stands for the whole semi-trailer, the trailer follows from the goods.
 
-Works well with
+## Works well with
+
 - Advanced Vehicle Options evo: a button opens the ticked vehicle there. Vehicles switched off in AVO are not in the list.
 - No Big Truck evo: it splits big deliveries into smaller ones where its rules apply. A small truck never becomes a semi-trailer.
 
 Neither of them is required.
 
-FAQ
+## FAQ
+
 - Can a service stop because of my choice? No. If no ticked vehicle can do a job, for example clear snow, the game sends one of its own.
 - I ticked a vehicle and still see others. Vehicles on the road finish their job first.
 - Do I get more vehicles? No, only other ones. The number belongs to the building.
@@ -48,11 +54,13 @@ FAQ
 - Do I lose my city without the mod? No. The city loads without it and the game chooses all vehicles again.
 - How do I start over? Options, "Clear all choices".
 
-Languages
+## Languages
 
 23 languages. English and German are checked by the author, the others are machine translated. Corrections are welcome.
 
-Source code: GitHub, GNU General Public License v3 or later.
+​
+
+Source code: [GitHub](https://github.com/CityGecko/CS2-ServiceVehicleSelector), GNU General Public License v3 or later.
 
 AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview image and the icon of the tab were drawn with Microsoft Copilot and adjusted with the help of Anthropic Claude.
 	</LongDescription>

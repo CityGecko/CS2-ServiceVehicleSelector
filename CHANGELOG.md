@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 - first release (not published yet)
+## 1.0.0 - first release (2026-12-22)
 
 Choose which vehicles a service building or company sends out. For game version 1.7.
 In honour of BloodyPenguin, author of the original

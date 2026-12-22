@@ -74,6 +74,8 @@ AI Disclaimer: With release of Service Vehicle Selector evo 1.0.0, parts of this
 	<Screenshot Value="../Artwork/Screenshots/04-options.jpg" />
 	<!--Tag, can be set multiple times-->
 	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/service-vehicle-selector-evo-support.1956396/" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->

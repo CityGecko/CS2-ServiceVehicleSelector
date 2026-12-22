@@ -6,7 +6,7 @@ The preview image and the icon of the tab were drawn with Microsoft Copilot and 
 
 Choose which vehicles a service building or company sends out.
 
-Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173479/Windows)
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173479/Windows) · Support: [Paradox Forum](https://forum.paradoxplaza.com/forum/threads/service-vehicle-selector-evo-support.1956396/)
 
 ## In honour of BloodyPenguin
 This mod carries its name in honour of **BloodyPenguin**, a veteran of Cities: Skylines modding, and their
